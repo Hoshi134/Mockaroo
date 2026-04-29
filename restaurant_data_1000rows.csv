@@ -1,0 +1,1001 @@
+Order ID,Customer Name,Order Date,Order Time,Category,Menu Item,Quantity,Unit Price ($),Subtotal ($),Tax ($),Total ($),Payment Method,Server,Table No.,Status
+1001,Ahmed Martinez,2024-01-13,21:30,Main Course,Mushroom Risotto,1,17.99,17.99,2.16,20.15,Credit Card,Bella M.,19,Refunded
+1002,Mia Johnson,2024-01-16,11:15,Main Course,Fish & Chips,2,16.99,33.98,4.08,38.06,Gift Card,George P.,8,Completed
+1003,Daniel Walker,2024-05-22,22:00,Main Course,Lamb Chops,1,29.99,29.99,3.6,33.59,Debit Card,Fiona L.,4,Completed
+1004,Carlos Jackson,2024-02-19,15:30,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Gift Card,George P.,3,Completed
+1005,Grace Thomas,2025-02-28,20:30,Main Course,Ribeye Steak,1,34.99,34.99,4.2,39.19,Debit Card,Bella M.,8,Completed
+1006,Tom Martinez,2024-07-13,14:45,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Debit Card,Evan S.,23,Refunded
+1007,Lena Kim,2024-11-27,11:15,Main Course,Chicken Alfredo,1,18.99,18.99,2.28,21.27,Cash,Diana K.,22,Refunded
+1008,Juan Lopez,2025-01-28,22:00,Main Course,Grilled Salmon,3,22.99,68.97,8.28,77.25,Mobile Pay,Bella M.,7,Completed
+1009,Lena Walker,2025-03-24,21:30,Main Course,Vegetable Stir Fry,1,15.99,15.99,1.92,17.91,Mobile Pay,Evan S.,5,Completed
+1010,Isabella Nguyen,2024-10-14,18:30,Beverages,Craft Beer,1,6.99,6.99,0.84,7.83,Debit Card,Hannah W.,3,Completed
+1011,Priya Johnson,2025-03-16,11:15,Main Course,Lamb Chops,2,29.99,59.98,7.2,67.18,Mobile Pay,Hannah W.,17,Completed
+1012,Robert Robinson,2025-03-16,10:00,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Mobile Pay,Hannah W.,1,Completed
+1013,Chen Young,2025-01-03,14:15,Appetizers,Chicken Wings,2,13.99,27.98,3.36,31.34,Gift Card,Diana K.,5,Cancelled
+1014,Ava Lee,2024-03-23,18:00,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Cash,Diana K.,2,Completed
+1015,Isabella Young,2024-10-17,11:00,Beverages,Fresh Juice,1,5.49,5.49,0.66,6.15,Gift Card,Chris T.,22,Completed
+1016,Emma Robinson,2024-03-25,14:45,Main Course,Fish & Chips,2,16.99,33.98,4.08,38.06,Debit Card,Evan S.,13,Refunded
+1017,Fatima Chen,2024-07-10,17:45,Appetizers,Garlic Bread,1,5.99,5.99,0.72,6.71,Cash,Diana K.,19,Completed
+1018,Isabella Smith,2024-02-06,21:00,Main Course,Ribeye Steak,3,34.99,104.97,12.6,117.57,Cash,Diana K.,9,Completed
+1019,Fatima Clark,2024-04-19,18:15,Beverages,Iced Tea,2,3.99,7.98,0.96,8.94,Mobile Pay,Bella M.,4,Completed
+1020,Fatima White,2024-06-30,16:45,Beverages,Fresh Juice,2,5.49,10.98,1.32,12.3,Credit Card,George P.,24,Completed
+1021,Juan Zhang,2025-03-17,11:15,Main Course,Mushroom Risotto,2,17.99,35.98,4.32,40.3,Debit Card,Chris T.,9,Completed
+1022,Daniel Anderson,2025-03-23,11:45,Appetizers,Spring Rolls,2,8.99,17.98,2.16,20.14,Gift Card,Bella M.,25,Completed
+1023,Tom Anderson,2024-03-26,16:45,Beverages,Iced Tea,3,3.99,11.97,1.44,13.41,Credit Card,George P.,1,Completed
+1024,William Taylor,2025-02-05,22:45,Desserts,Ice Cream Sundae,2,6.99,13.98,1.68,15.66,Gift Card,Hannah W.,5,Refunded
+1025,Michael Thomas,2024-04-21,10:00,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Mobile Pay,Chris T.,2,Cancelled
+1026,Luis Garcia,2025-03-11,12:00,Appetizers,Bruschetta,3,8.49,25.47,3.06,28.53,Mobile Pay,Diana K.,19,Completed
+1027,Chloe Johnson,2024-11-13,11:45,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Cash,Evan S.,13,Completed
+1028,David Kim,2024-11-26,14:45,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Gift Card,Bella M.,3,Cancelled
+1029,Grace Wilson,2024-09-16,14:15,Desserts,Chocolate Lava Cake,3,8.99,26.97,3.24,30.21,Cash,Chris T.,15,Completed
+1030,Sarah Robinson,2024-12-26,14:00,Desserts,Chocolate Lava Cake,3,8.99,26.97,3.24,30.21,Debit Card,Bella M.,4,Completed
+1031,Chen Robinson,2024-03-20,14:30,Main Course,Shrimp Scampi,1,21.99,21.99,2.64,24.63,Cash,Hannah W.,9,Cancelled
+1032,Anna King,2025-03-09,10:00,Beverages,Fresh Juice,1,5.49,5.49,0.66,6.15,Credit Card,Chris T.,21,Completed
+1033,Robert Davis,2025-01-14,17:45,Appetizers,Spring Rolls,1,8.99,8.99,1.08,10.07,Debit Card,Alex R.,12,Cancelled
+1034,Kevin Robinson,2024-03-16,16:15,Appetizers,Caesar Salad,1,10.99,10.99,1.32,12.31,Credit Card,Diana K.,22,Completed
+1035,Isabella Kim,2024-02-22,15:45,Main Course,Mushroom Risotto,3,17.99,53.97,6.48,60.45,Debit Card,Alex R.,6,Completed
+1036,Chen King,2024-06-19,22:45,Main Course,BBQ Ribs,1,26.99,26.99,3.24,30.23,Credit Card,Alex R.,16,Completed
+1037,Isabella Wilson,2025-02-22,17:30,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Debit Card,Fiona L.,9,Completed
+1038,Tom Garcia,2025-01-30,14:30,Beverages,Soft Drink,4,2.99,11.96,1.44,13.4,Gift Card,Alex R.,4,Completed
+1039,Anna Taylor,2024-04-01,19:30,Appetizers,Spring Rolls,2,8.99,17.98,2.16,20.14,Cash,Fiona L.,14,Refunded
+1040,Chloe Lewis,2024-02-29,16:15,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Credit Card,Diana K.,12,Cancelled
+1041,Mia Garcia,2024-12-06,15:30,Appetizers,Bruschetta,3,8.49,25.47,3.06,28.53,Gift Card,George P.,11,Completed
+1042,William Patel,2024-05-31,18:15,Main Course,Lamb Chops,2,29.99,59.98,7.2,67.18,Mobile Pay,Chris T.,20,Refunded
+1043,Kevin Thomas,2024-07-26,18:00,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Gift Card,Fiona L.,15,Cancelled
+1044,Daniel Harris,2024-12-11,13:45,Main Course,Ribeye Steak,1,34.99,34.99,4.2,39.19,Gift Card,Bella M.,25,Completed
+1045,Isabella Kim,2024-06-07,13:15,Main Course,Grilled Salmon,1,22.99,22.99,2.76,25.75,Mobile Pay,Bella M.,15,Cancelled
+1046,Mia Young,2024-11-18,19:15,Beverages,House Wine,1,8.99,8.99,1.08,10.07,Debit Card,Alex R.,25,Refunded
+1047,Tom Lee,2025-03-29,11:45,Main Course,Chicken Alfredo,3,18.99,56.97,6.84,63.81,Gift Card,Alex R.,18,Completed
+1048,Isabella King,2025-03-10,11:45,Main Course,Vegetable Stir Fry,2,15.99,31.98,3.84,35.82,Gift Card,Fiona L.,25,Cancelled
+1049,Anna Harris,2024-11-09,21:45,Beverages,Iced Tea,2,3.99,7.98,0.96,8.94,Mobile Pay,Evan S.,25,Completed
+1050,Isabella Lopez,2024-11-22,14:45,Main Course,BBQ Ribs,1,26.99,26.99,3.24,30.23,Cash,Evan S.,11,Completed
+1051,Juan Young,2024-10-03,11:15,Main Course,Mushroom Risotto,1,17.99,17.99,2.16,20.15,Debit Card,Diana K.,3,Refunded
+1052,Mia White,2024-06-18,18:45,Beverages,Fresh Lemonade,1,4.99,4.99,0.6,5.59,Mobile Pay,Alex R.,25,Completed
+1053,Kevin Jackson,2024-09-01,10:30,Desserts,Ice Cream Sundae,3,6.99,20.97,2.52,23.49,Mobile Pay,Diana K.,16,Cancelled
+1054,Isabella Taylor,2024-08-11,17:00,Beverages,Sparkling Water,2,2.99,5.98,0.72,6.7,Mobile Pay,Chris T.,15,Refunded
+1055,Lena Brown,2024-11-14,18:00,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Credit Card,George P.,5,Completed
+1056,Tom Harris,2024-04-03,10:30,Beverages,Sparkling Water,1,2.99,2.99,0.36,3.35,Cash,George P.,9,Completed
+1057,Priya Lopez,2024-08-03,14:00,Beverages,Fresh Lemonade,2,4.99,9.98,1.2,11.18,Credit Card,Diana K.,21,Completed
+1058,Carlos Lee,2024-11-29,10:00,Main Course,Mushroom Risotto,3,17.99,53.97,6.48,60.45,Gift Card,Diana K.,5,Completed
+1059,Emma Kim,2024-02-28,19:15,Beverages,Soft Drink,1,2.99,2.99,0.36,3.35,Cash,Bella M.,25,Completed
+1060,Sarah Davis,2024-06-08,11:00,Desserts,Crème Brûlée,2,9.49,18.98,2.28,21.26,Mobile Pay,Diana K.,3,Completed
+1061,Kevin Patel,2025-03-01,20:15,Appetizers,Bruschetta,2,8.49,16.98,2.04,19.02,Gift Card,Alex R.,12,Completed
+1062,Grace White,2024-12-04,15:00,Desserts,Chocolate Lava Cake,3,8.99,26.97,3.24,30.21,Mobile Pay,George P.,12,Completed
+1063,Ahmed Young,2025-02-28,17:15,Beverages,Iced Tea,2,3.99,7.98,0.96,8.94,Cash,Hannah W.,15,Cancelled
+1064,Mia Lopez,2025-01-09,19:30,Desserts,Cheesecake,3,7.99,23.97,2.88,26.85,Credit Card,Hannah W.,8,Completed
+1065,Priya Harris,2024-10-18,19:45,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Cash,Hannah W.,7,Completed
+1066,Ava Zhang,2024-05-12,15:30,Desserts,Crème Brûlée,1,9.49,9.49,1.14,10.63,Debit Card,Diana K.,24,Completed
+1067,Mia Clark,2024-10-11,22:15,Beverages,Soft Drink,2,2.99,5.98,0.72,6.7,Mobile Pay,Bella M.,10,Completed
+1068,Isabella Jackson,2024-12-20,13:30,Desserts,Ice Cream Sundae,2,6.99,13.98,1.68,15.66,Cash,Fiona L.,12,Completed
+1069,Yuki Harris,2024-05-18,14:30,Main Course,Ribeye Steak,2,34.99,69.98,8.4,78.38,Cash,Chris T.,7,Completed
+1070,Michael Nguyen,2024-09-04,14:30,Appetizers,Chicken Wings,1,13.99,13.99,1.68,15.67,Debit Card,Chris T.,10,Completed
+1071,James Patel,2024-09-30,12:30,Appetizers,Spring Rolls,2,8.99,17.98,2.16,20.14,Debit Card,Hannah W.,4,Refunded
+1072,Tom Smith,2024-10-20,14:45,Beverages,House Wine,1,8.99,8.99,1.08,10.07,Credit Card,Hannah W.,4,Completed
+1073,Sarah Garcia,2024-07-24,17:00,Appetizers,Garlic Bread,1,5.99,5.99,0.72,6.71,Gift Card,Bella M.,8,Completed
+1074,Emily Robinson,2025-01-26,16:15,Beverages,House Wine,3,8.99,26.97,3.24,30.21,Cash,George P.,10,Cancelled
+1075,Kevin Hall,2024-01-31,19:00,Main Course,Mushroom Risotto,1,17.99,17.99,2.16,20.15,Credit Card,Diana K.,6,Completed
+1076,Grace Garcia,2024-03-21,10:45,Beverages,Soft Drink,2,2.99,5.98,0.72,6.7,Cash,Diana K.,10,Completed
+1077,Yuki Thomas,2024-12-25,17:00,Main Course,BBQ Ribs,2,26.99,53.98,6.48,60.46,Gift Card,Diana K.,14,Refunded
+1078,Emily Robinson,2024-04-25,20:15,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Debit Card,Evan S.,15,Completed
+1079,Emily Harris,2024-12-18,14:45,Desserts,Crème Brûlée,2,9.49,18.98,2.28,21.26,Mobile Pay,Alex R.,14,Completed
+1080,Chen Hernandez,2024-11-05,14:00,Appetizers,Garlic Bread,4,5.99,23.96,2.88,26.84,Gift Card,Alex R.,25,Cancelled
+1081,Fatima Lopez,2024-05-17,19:00,Main Course,Vegetable Stir Fry,2,15.99,31.98,3.84,35.82,Mobile Pay,Chris T.,19,Completed
+1082,Mia Chen,2025-02-20,17:00,Beverages,Sparkling Water,1,2.99,2.99,0.36,3.35,Cash,Bella M.,6,Refunded
+1083,Juan White,2024-12-21,17:30,Beverages,Fresh Juice,2,5.49,10.98,1.32,12.3,Credit Card,Bella M.,11,Completed
+1084,Robert Hernandez,2024-02-29,22:45,Appetizers,Bruschetta,3,8.49,25.47,3.06,28.53,Mobile Pay,Alex R.,7,Completed
+1085,Luis Moore,2024-11-14,22:45,Beverages,Fresh Juice,1,5.49,5.49,0.66,6.15,Cash,Chris T.,10,Cancelled
+1086,Daniel Young,2024-12-23,17:00,Appetizers,Bruschetta,2,8.49,16.98,2.04,19.02,Debit Card,Chris T.,10,Refunded
+1087,Grace Smith,2024-10-09,16:00,Main Course,Ribeye Steak,1,34.99,34.99,4.2,39.19,Credit Card,Chris T.,16,Refunded
+1088,Lena Patel,2024-05-29,18:30,Beverages,Fresh Juice,1,5.49,5.49,0.66,6.15,Mobile Pay,Hannah W.,18,Completed
+1089,David Jackson,2024-04-07,19:15,Appetizers,Caesar Salad,2,10.99,21.98,2.64,24.62,Mobile Pay,Evan S.,1,Completed
+1090,Olivia Nguyen,2024-06-01,19:45,Main Course,Vegetable Stir Fry,2,15.99,31.98,3.84,35.82,Cash,George P.,15,Completed
+1091,Lena Hernandez,2025-03-21,13:15,Beverages,Iced Tea,3,3.99,11.97,1.44,13.41,Mobile Pay,Fiona L.,24,Completed
+1092,Emma Patel,2025-02-19,16:45,Main Course,Vegetable Stir Fry,4,15.99,63.96,7.68,71.64,Debit Card,Fiona L.,4,Cancelled
+1093,Tom Gonzalez,2024-08-13,11:45,Appetizers,Bruschetta,1,8.49,8.49,1.02,9.51,Debit Card,Hannah W.,9,Completed
+1094,Juan Hall,2024-12-20,16:00,Desserts,Crème Brûlée,1,9.49,9.49,1.14,10.63,Cash,Hannah W.,18,Refunded
+1095,Maria Hall,2024-02-05,13:30,Main Course,Ribeye Steak,1,34.99,34.99,4.2,39.19,Credit Card,Bella M.,15,Refunded
+1096,Sophia Patel,2024-06-02,10:00,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Cash,Chris T.,8,Completed
+1097,Luis White,2024-10-16,20:15,Main Course,Chicken Alfredo,1,18.99,18.99,2.28,21.27,Mobile Pay,Diana K.,16,Cancelled
+1098,Lena Walker,2024-03-14,13:45,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Credit Card,Evan S.,22,Completed
+1099,Grace Davis,2024-02-07,17:30,Desserts,Ice Cream Sundae,2,6.99,13.98,1.68,15.66,Mobile Pay,Diana K.,13,Completed
+1100,Tom Clark,2024-02-24,13:45,Desserts,Crème Brûlée,1,9.49,9.49,1.14,10.63,Cash,George P.,9,Completed
+1101,James Walker,2025-03-18,20:00,Beverages,Fresh Juice,3,5.49,16.47,1.98,18.45,Cash,Fiona L.,8,Completed
+1102,Ahmed Wilson,2024-11-13,14:15,Appetizers,Bruschetta,2,8.49,16.98,2.04,19.02,Cash,Alex R.,19,Completed
+1103,Ava Nguyen,2024-03-08,11:30,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Debit Card,Fiona L.,17,Cancelled
+1104,Luis King,2024-05-19,12:30,Beverages,Fresh Juice,1,5.49,5.49,0.66,6.15,Cash,Hannah W.,3,Completed
+1105,David Lee,2024-04-25,20:45,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Credit Card,Bella M.,15,Completed
+1106,Ava Kim,2025-01-18,20:30,Beverages,Fresh Juice,2,5.49,10.98,1.32,12.3,Cash,Diana K.,16,Completed
+1107,James Hall,2025-03-28,18:30,Main Course,Ribeye Steak,2,34.99,69.98,8.4,78.38,Mobile Pay,Evan S.,21,Refunded
+1108,Mia Martinez,2024-03-12,10:00,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Debit Card,Chris T.,13,Cancelled
+1109,Daniel Moore,2024-12-09,21:45,Main Course,Lamb Chops,2,29.99,59.98,7.2,67.18,Mobile Pay,George P.,9,Cancelled
+1110,Maria Patel,2024-07-08,13:45,Beverages,Iced Tea,3,3.99,11.97,1.44,13.41,Credit Card,Fiona L.,18,Refunded
+1111,Anna Chen,2024-07-02,10:45,Desserts,Cheesecake,4,7.99,31.96,3.84,35.8,Mobile Pay,Diana K.,21,Completed
+1112,Ahmed Hall,2024-01-11,10:30,Main Course,Chicken Alfredo,2,18.99,37.98,4.56,42.54,Debit Card,Diana K.,19,Completed
+1113,Michael Lopez,2025-03-21,13:30,Main Course,Grilled Salmon,1,22.99,22.99,2.76,25.75,Debit Card,Evan S.,6,Completed
+1114,Emily Kim,2025-03-19,10:15,Appetizers,Caesar Salad,2,10.99,21.98,2.64,24.62,Debit Card,Fiona L.,1,Cancelled
+1115,Sophia Taylor,2024-01-27,12:45,Appetizers,Bruschetta,1,8.49,8.49,1.02,9.51,Mobile Pay,Bella M.,15,Completed
+1116,Luis Anderson,2024-11-10,10:30,Beverages,Soft Drink,4,2.99,11.96,1.44,13.4,Credit Card,George P.,14,Completed
+1117,Fatima Martinez,2024-09-08,21:45,Appetizers,Spring Rolls,1,8.99,8.99,1.08,10.07,Debit Card,Chris T.,9,Completed
+1118,Chloe Chen,2024-10-26,18:30,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Mobile Pay,George P.,4,Cancelled
+1119,Raj Patel,2024-02-28,20:15,Beverages,House Wine,3,8.99,26.97,3.24,30.21,Mobile Pay,Hannah W.,13,Completed
+1120,Mia Nguyen,2024-02-18,15:45,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Debit Card,Hannah W.,3,Refunded
+1121,Carlos Lopez,2024-02-13,11:45,Appetizers,Bruschetta,2,8.49,16.98,2.04,19.02,Debit Card,Alex R.,19,Cancelled
+1122,Grace Robinson,2024-06-17,20:00,Beverages,Sparkling Water,3,2.99,8.97,1.08,10.05,Mobile Pay,Alex R.,10,Refunded
+1123,Chloe Thomas,2024-06-29,11:15,Main Course,Vegetable Stir Fry,1,15.99,15.99,1.92,17.91,Credit Card,Fiona L.,4,Completed
+1124,Priya Taylor,2024-10-20,13:45,Appetizers,Calamari,3,12.99,38.97,4.68,43.65,Cash,Chris T.,9,Completed
+1125,Yuki Lee,2024-06-07,15:30,Appetizers,Garlic Bread,3,5.99,17.97,2.16,20.13,Gift Card,George P.,3,Refunded
+1126,David Nguyen,2024-11-20,10:00,Main Course,Lamb Chops,1,29.99,29.99,3.6,33.59,Cash,Fiona L.,10,Completed
+1127,Chen Hernandez,2025-02-01,19:00,Appetizers,Garlic Bread,1,5.99,5.99,0.72,6.71,Gift Card,Bella M.,9,Completed
+1128,Daniel Kim,2024-08-05,17:45,Beverages,Sparkling Water,1,2.99,2.99,0.36,3.35,Gift Card,Fiona L.,14,Completed
+1129,Emily Thomas,2024-12-13,20:45,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Gift Card,Alex R.,7,Completed
+1130,Olivia Wilson,2025-01-27,12:30,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Mobile Pay,George P.,6,Refunded
+1131,David Jackson,2024-09-29,21:15,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Credit Card,Alex R.,15,Completed
+1132,Lena Garcia,2025-03-17,15:45,Beverages,Soft Drink,2,2.99,5.98,0.72,6.7,Cash,George P.,1,Completed
+1133,Juan Davis,2025-02-14,19:45,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Credit Card,George P.,19,Completed
+1134,William Lewis,2024-02-10,16:30,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Debit Card,Bella M.,17,Completed
+1135,Luis Wilson,2025-02-01,15:30,Main Course,Mushroom Risotto,1,17.99,17.99,2.16,20.15,Cash,Chris T.,20,Completed
+1136,David Lee,2025-01-23,20:00,Main Course,Vegetable Stir Fry,1,15.99,15.99,1.92,17.91,Gift Card,Hannah W.,22,Cancelled
+1137,Lena Young,2024-10-16,20:30,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Mobile Pay,Evan S.,9,Completed
+1138,Kevin Johnson,2024-06-29,18:00,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Credit Card,Evan S.,3,Completed
+1139,Ahmed Gonzalez,2025-03-13,11:45,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Credit Card,Diana K.,11,Completed
+1140,Chloe Clark,2024-09-13,12:00,Beverages,Fresh Lemonade,3,4.99,14.97,1.8,16.77,Cash,Bella M.,17,Refunded
+1141,Ahmed Davis,2024-01-21,13:45,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Debit Card,Fiona L.,10,Completed
+1142,William White,2025-01-31,15:00,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Gift Card,George P.,10,Refunded
+1143,Robert Nguyen,2025-03-12,20:15,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Debit Card,Evan S.,21,Completed
+1144,Yuki Kim,2024-07-19,12:00,Desserts,Crème Brûlée,1,9.49,9.49,1.14,10.63,Cash,Bella M.,21,Completed
+1145,Fatima White,2024-09-17,15:00,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Debit Card,Hannah W.,7,Completed
+1146,Isabella Brown,2024-03-20,11:30,Appetizers,Calamari,2,12.99,25.98,3.12,29.1,Gift Card,Fiona L.,25,Completed
+1147,Chloe Brown,2024-11-01,16:15,Main Course,Chicken Alfredo,3,18.99,56.97,6.84,63.81,Gift Card,Hannah W.,2,Completed
+1148,Mia Moore,2024-12-12,21:15,Beverages,Craft Beer,1,6.99,6.99,0.84,7.83,Mobile Pay,Diana K.,10,Completed
+1149,Raj Zhang,2024-08-28,13:30,Beverages,House Wine,2,8.99,17.98,2.16,20.14,Mobile Pay,George P.,6,Cancelled
+1150,Sarah Wilson,2025-02-14,19:15,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Cash,Bella M.,23,Cancelled
+1151,Tom Lewis,2025-03-11,11:30,Appetizers,Chicken Wings,1,13.99,13.99,1.68,15.67,Mobile Pay,Chris T.,14,Cancelled
+1152,Carlos King,2024-04-23,17:30,Appetizers,Soup of the Day,1,7.99,7.99,0.96,8.95,Gift Card,Diana K.,13,Completed
+1153,Carlos Moore,2024-04-24,10:30,Appetizers,Chicken Wings,2,13.99,27.98,3.36,31.34,Cash,Chris T.,2,Completed
+1154,Olivia King,2025-02-28,17:15,Beverages,House Wine,2,8.99,17.98,2.16,20.14,Credit Card,Evan S.,7,Completed
+1155,Sarah Brown,2024-10-07,21:45,Appetizers,Chicken Wings,1,13.99,13.99,1.68,15.67,Cash,Alex R.,8,Completed
+1156,Mia Chen,2025-02-10,19:45,Appetizers,Spring Rolls,3,8.99,26.97,3.24,30.21,Mobile Pay,Alex R.,21,Cancelled
+1157,Luis Walker,2024-05-03,21:15,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Cash,George P.,6,Completed
+1158,Fatima Kim,2024-02-13,18:30,Appetizers,Calamari,2,12.99,25.98,3.12,29.1,Gift Card,Alex R.,13,Cancelled
+1159,Tom Clark,2024-01-23,20:45,Desserts,Tiramisu,2,8.49,16.98,2.04,19.02,Cash,Fiona L.,8,Completed
+1160,Chen Kim,2024-11-17,11:30,Main Course,Grilled Salmon,1,22.99,22.99,2.76,25.75,Cash,Chris T.,25,Refunded
+1161,Fatima Harris,2024-12-22,17:15,Main Course,Ribeye Steak,2,34.99,69.98,8.4,78.38,Mobile Pay,Evan S.,7,Completed
+1162,Maria Zhang,2024-04-12,10:30,Desserts,Crème Brûlée,1,9.49,9.49,1.14,10.63,Gift Card,Evan S.,2,Completed
+1163,Priya Chen,2024-04-07,14:30,Appetizers,Chicken Wings,2,13.99,27.98,3.36,31.34,Cash,Fiona L.,14,Completed
+1164,Anna Jackson,2025-01-15,17:45,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Mobile Pay,Evan S.,3,Completed
+1165,Chen White,2024-02-10,16:15,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Cash,Evan S.,10,Refunded
+1166,Daniel Hall,2025-01-02,16:15,Beverages,Sparkling Water,1,2.99,2.99,0.36,3.35,Cash,George P.,9,Cancelled
+1167,Ahmed Zhang,2024-01-30,11:45,Desserts,Crème Brûlée,3,9.49,28.47,3.42,31.89,Debit Card,Chris T.,20,Completed
+1168,Fatima Zhang,2024-08-12,10:15,Appetizers,Garlic Bread,2,5.99,11.98,1.44,13.42,Cash,George P.,19,Completed
+1169,Maria Hall,2024-03-19,20:45,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Credit Card,Chris T.,17,Cancelled
+1170,Ava Jackson,2024-06-09,20:30,Main Course,Ribeye Steak,1,34.99,34.99,4.2,39.19,Debit Card,George P.,18,Completed
+1171,Emily Taylor,2025-01-31,14:45,Main Course,BBQ Ribs,2,26.99,53.98,6.48,60.46,Mobile Pay,Bella M.,5,Completed
+1172,Tom Garcia,2024-08-19,12:45,Appetizers,Chicken Wings,2,13.99,27.98,3.36,31.34,Cash,Fiona L.,23,Refunded
+1173,Carlos Robinson,2024-10-04,14:30,Main Course,Chicken Alfredo,2,18.99,37.98,4.56,42.54,Gift Card,Bella M.,7,Completed
+1174,Raj Brown,2024-05-01,22:45,Appetizers,Caesar Salad,2,10.99,21.98,2.64,24.62,Cash,Chris T.,20,Completed
+1175,Anna Garcia,2024-02-03,14:45,Beverages,Craft Beer,1,6.99,6.99,0.84,7.83,Mobile Pay,Bella M.,5,Cancelled
+1176,Juan Chen,2024-02-07,17:45,Desserts,Cheesecake,3,7.99,23.97,2.88,26.85,Gift Card,Chris T.,25,Refunded
+1177,David White,2024-09-14,10:00,Main Course,BBQ Ribs,1,26.99,26.99,3.24,30.23,Cash,Diana K.,12,Refunded
+1178,Luis Young,2024-05-25,11:30,Main Course,Fish & Chips,1,16.99,16.99,2.04,19.03,Cash,Bella M.,17,Cancelled
+1179,Ahmed Davis,2024-10-30,19:15,Main Course,Shrimp Scampi,3,21.99,65.97,7.92,73.89,Gift Card,Alex R.,3,Completed
+1180,Maria Chen,2025-01-29,19:30,Main Course,Lamb Chops,2,29.99,59.98,7.2,67.18,Credit Card,Evan S.,21,Completed
+1181,Olivia Clark,2024-05-05,22:45,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Credit Card,Hannah W.,14,Completed
+1182,Emma Harris,2024-04-14,15:15,Desserts,Tiramisu,2,8.49,16.98,2.04,19.02,Cash,Chris T.,25,Completed
+1183,Ava Lewis,2024-10-14,11:30,Main Course,Vegetable Stir Fry,1,15.99,15.99,1.92,17.91,Mobile Pay,Chris T.,4,Completed
+1184,Maria Thomas,2024-07-15,19:45,Main Course,Chicken Alfredo,3,18.99,56.97,6.84,63.81,Gift Card,Fiona L.,7,Refunded
+1185,Priya Davis,2024-09-12,18:45,Beverages,Sparkling Water,1,2.99,2.99,0.36,3.35,Credit Card,Hannah W.,8,Completed
+1186,Michael Walker,2024-06-29,10:00,Desserts,Ice Cream Sundae,2,6.99,13.98,1.68,15.66,Mobile Pay,Alex R.,4,Completed
+1187,Mia Brown,2025-03-27,14:30,Beverages,Sparkling Water,1,2.99,2.99,0.36,3.35,Credit Card,Diana K.,12,Cancelled
+1188,Grace Thomas,2024-02-07,16:45,Desserts,Crème Brûlée,2,9.49,18.98,2.28,21.26,Credit Card,Bella M.,13,Completed
+1189,Ava Zhang,2024-06-22,18:30,Main Course,Mushroom Risotto,2,17.99,35.98,4.32,40.3,Mobile Pay,Alex R.,2,Cancelled
+1190,Maria Brown,2024-12-31,15:45,Beverages,Iced Tea,2,3.99,7.98,0.96,8.94,Gift Card,Fiona L.,20,Completed
+1191,Juan Davis,2024-07-20,19:30,Desserts,Crème Brûlée,3,9.49,28.47,3.42,31.89,Gift Card,Evan S.,16,Completed
+1192,Sarah Smith,2024-07-07,15:00,Beverages,Craft Beer,1,6.99,6.99,0.84,7.83,Credit Card,Hannah W.,9,Cancelled
+1193,Ahmed Zhang,2025-02-01,19:15,Appetizers,Calamari,1,12.99,12.99,1.56,14.55,Gift Card,George P.,5,Refunded
+1194,Sarah Kim,2024-05-04,10:00,Main Course,Grilled Salmon,1,22.99,22.99,2.76,25.75,Mobile Pay,George P.,23,Completed
+1195,Michael White,2024-09-13,22:45,Appetizers,Bruschetta,1,8.49,8.49,1.02,9.51,Debit Card,Fiona L.,22,Cancelled
+1196,Emma Lewis,2024-07-11,15:15,Beverages,Craft Beer,1,6.99,6.99,0.84,7.83,Cash,Evan S.,20,Refunded
+1197,Emma Wilson,2024-05-06,14:30,Main Course,BBQ Ribs,2,26.99,53.98,6.48,60.46,Debit Card,Hannah W.,11,Refunded
+1198,Emma Moore,2024-10-13,22:30,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Gift Card,George P.,12,Completed
+1199,Priya Zhang,2024-03-15,14:00,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Mobile Pay,Evan S.,24,Refunded
+1200,Emma Wilson,2024-04-13,18:30,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Gift Card,Diana K.,2,Completed
+1201,Fatima Young,2024-09-28,13:15,Appetizers,Spring Rolls,1,8.99,8.99,1.08,10.07,Mobile Pay,Chris T.,1,Completed
+1202,Grace King,2024-03-21,16:45,Beverages,Soft Drink,1,2.99,2.99,0.36,3.35,Cash,Evan S.,21,Completed
+1203,Maria King,2025-01-28,11:15,Appetizers,Garlic Bread,1,5.99,5.99,0.72,6.71,Debit Card,George P.,16,Completed
+1204,Sophia King,2025-01-18,14:00,Appetizers,Caesar Salad,2,10.99,21.98,2.64,24.62,Credit Card,Evan S.,15,Completed
+1205,Ahmed Robinson,2024-09-25,17:15,Beverages,Sparkling Water,1,2.99,2.99,0.36,3.35,Credit Card,Chris T.,24,Completed
+1206,Daniel Chen,2024-05-11,21:15,Appetizers,Bruschetta,1,8.49,8.49,1.02,9.51,Cash,Diana K.,6,Cancelled
+1207,Chloe Gonzalez,2024-11-23,16:45,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Credit Card,Chris T.,16,Completed
+1208,Juan King,2024-05-07,10:30,Beverages,Iced Tea,1,3.99,3.99,0.48,4.47,Cash,Evan S.,19,Completed
+1209,Chen Walker,2024-01-06,14:30,Main Course,Grilled Salmon,2,22.99,45.98,5.52,51.5,Mobile Pay,Chris T.,13,Completed
+1210,Fatima Lewis,2025-03-30,21:30,Appetizers,Bruschetta,3,8.49,25.47,3.06,28.53,Cash,Diana K.,8,Completed
+1211,David Clark,2024-03-19,17:30,Beverages,Soft Drink,2,2.99,5.98,0.72,6.7,Mobile Pay,Diana K.,25,Cancelled
+1212,Isabella Kim,2025-01-21,19:00,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Credit Card,Bella M.,2,Cancelled
+1213,Sarah Robinson,2024-09-15,13:15,Main Course,Shrimp Scampi,3,21.99,65.97,7.92,73.89,Mobile Pay,Diana K.,23,Completed
+1214,Kevin Clark,2024-02-16,18:45,Appetizers,Soup of the Day,1,7.99,7.99,0.96,8.95,Mobile Pay,Alex R.,18,Completed
+1215,Daniel Kim,2025-02-17,14:00,Beverages,Sparkling Water,3,2.99,8.97,1.08,10.05,Debit Card,Bella M.,2,Cancelled
+1216,Mia Moore,2024-12-24,11:00,Appetizers,Soup of the Day,1,7.99,7.99,0.96,8.95,Mobile Pay,Chris T.,25,Completed
+1217,Ahmed Nguyen,2024-11-26,16:30,Beverages,House Wine,3,8.99,26.97,3.24,30.21,Mobile Pay,Bella M.,22,Completed
+1218,Fatima Gonzalez,2024-10-03,12:30,Appetizers,Garlic Bread,4,5.99,23.96,2.88,26.84,Mobile Pay,Chris T.,24,Cancelled
+1219,Isabella Lopez,2024-01-02,22:00,Desserts,Ice Cream Sundae,2,6.99,13.98,1.68,15.66,Gift Card,George P.,8,Completed
+1220,Isabella Harris,2024-06-26,12:30,Main Course,Ribeye Steak,1,34.99,34.99,4.2,39.19,Mobile Pay,Alex R.,8,Cancelled
+1221,Michael Garcia,2024-02-21,19:00,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Credit Card,Alex R.,13,Completed
+1222,Daniel Anderson,2024-10-03,13:00,Main Course,Fish & Chips,4,16.99,67.96,8.16,76.12,Debit Card,Fiona L.,19,Refunded
+1223,Chloe Lee,2024-12-10,15:15,Desserts,Cheesecake,4,7.99,31.96,3.84,35.8,Gift Card,George P.,10,Completed
+1224,Robert Johnson,2024-10-12,19:15,Beverages,Craft Beer,1,6.99,6.99,0.84,7.83,Cash,George P.,17,Refunded
+1225,Juan Patel,2024-08-01,16:15,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Gift Card,Diana K.,8,Completed
+1226,Olivia Gonzalez,2024-12-28,12:45,Appetizers,Calamari,1,12.99,12.99,1.56,14.55,Mobile Pay,Chris T.,13,Cancelled
+1227,Isabella Taylor,2024-04-14,15:00,Beverages,Fresh Juice,1,5.49,5.49,0.66,6.15,Gift Card,Diana K.,2,Refunded
+1228,Robert Jackson,2024-12-10,19:00,Appetizers,Garlic Bread,3,5.99,17.97,2.16,20.13,Gift Card,Diana K.,16,Refunded
+1229,Michael Gonzalez,2024-06-19,14:00,Main Course,Mushroom Risotto,4,17.99,71.96,8.64,80.6,Credit Card,Hannah W.,8,Refunded
+1230,Yuki Hall,2024-12-26,13:45,Main Course,Fish & Chips,1,16.99,16.99,2.04,19.03,Cash,Hannah W.,18,Completed
+1231,Ahmed Moore,2024-06-06,14:30,Beverages,House Wine,1,8.99,8.99,1.08,10.07,Mobile Pay,Diana K.,12,Completed
+1232,Juan White,2024-01-24,19:15,Main Course,Grilled Salmon,1,22.99,22.99,2.76,25.75,Gift Card,George P.,10,Cancelled
+1233,David Wilson,2024-06-17,13:45,Main Course,Vegetable Stir Fry,2,15.99,31.98,3.84,35.82,Cash,Hannah W.,24,Completed
+1234,Ahmed Nguyen,2024-09-08,17:15,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Gift Card,Chris T.,18,Completed
+1235,Ahmed Johnson,2024-09-25,10:00,Appetizers,Chicken Wings,1,13.99,13.99,1.68,15.67,Debit Card,Diana K.,3,Refunded
+1236,Yuki Brown,2024-01-05,13:45,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Gift Card,Hannah W.,1,Completed
+1237,James Robinson,2024-10-09,16:00,Appetizers,Calamari,2,12.99,25.98,3.12,29.1,Gift Card,Alex R.,17,Completed
+1238,Sarah Patel,2024-12-11,16:15,Appetizers,Spring Rolls,2,8.99,17.98,2.16,20.14,Debit Card,Evan S.,12,Completed
+1239,Robert Zhang,2024-07-22,11:30,Beverages,House Wine,2,8.99,17.98,2.16,20.14,Debit Card,Bella M.,21,Completed
+1240,Tom Chen,2025-01-23,10:00,Beverages,House Wine,1,8.99,8.99,1.08,10.07,Mobile Pay,Alex R.,23,Completed
+1241,Sophia Garcia,2024-09-12,16:30,Appetizers,Calamari,3,12.99,38.97,4.68,43.65,Debit Card,Hannah W.,9,Completed
+1242,Maria King,2024-02-08,20:30,Appetizers,Garlic Bread,3,5.99,17.97,2.16,20.13,Cash,Diana K.,19,Completed
+1243,David Lee,2025-02-24,21:45,Appetizers,Caesar Salad,1,10.99,10.99,1.32,12.31,Debit Card,George P.,22,Cancelled
+1244,Anna Robinson,2024-06-18,16:15,Appetizers,Calamari,2,12.99,25.98,3.12,29.1,Cash,Bella M.,14,Completed
+1245,Isabella Lopez,2024-02-08,15:45,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Mobile Pay,Diana K.,12,Completed
+1246,Grace Jackson,2024-08-09,12:45,Appetizers,Chicken Wings,2,13.99,27.98,3.36,31.34,Debit Card,Bella M.,3,Refunded
+1247,Robert Brown,2024-07-13,21:15,Beverages,Sparkling Water,1,2.99,2.99,0.36,3.35,Credit Card,Evan S.,15,Completed
+1248,Ava Lee,2024-05-18,11:15,Appetizers,Garlic Bread,1,5.99,5.99,0.72,6.71,Gift Card,George P.,4,Cancelled
+1249,James Garcia,2024-06-30,18:00,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Mobile Pay,Bella M.,24,Completed
+1250,Anna Robinson,2024-05-04,19:15,Beverages,Iced Tea,1,3.99,3.99,0.48,4.47,Cash,Hannah W.,5,Completed
+1251,Carlos Davis,2024-08-10,14:45,Desserts,Ice Cream Sundae,2,6.99,13.98,1.68,15.66,Cash,Diana K.,24,Completed
+1252,Ahmed Clark,2024-10-31,19:15,Beverages,Fresh Lemonade,1,4.99,4.99,0.6,5.59,Credit Card,Fiona L.,20,Completed
+1253,William Zhang,2025-03-17,15:45,Desserts,Ice Cream Sundae,3,6.99,20.97,2.52,23.49,Gift Card,Evan S.,11,Completed
+1254,Chloe Patel,2024-04-12,17:30,Main Course,Lamb Chops,4,29.99,119.96,14.4,134.36,Cash,Hannah W.,19,Refunded
+1255,Raj Anderson,2024-06-15,16:30,Beverages,Sparkling Water,1,2.99,2.99,0.36,3.35,Gift Card,Chris T.,22,Completed
+1256,Priya Robinson,2024-01-14,21:45,Main Course,Vegetable Stir Fry,2,15.99,31.98,3.84,35.82,Credit Card,Hannah W.,5,Completed
+1257,Ahmed Thomas,2024-05-03,14:15,Beverages,Fresh Juice,1,5.49,5.49,0.66,6.15,Mobile Pay,Hannah W.,19,Cancelled
+1258,William Robinson,2024-09-16,21:45,Appetizers,Chicken Wings,4,13.99,55.96,6.72,62.68,Gift Card,Bella M.,4,Cancelled
+1259,Priya Anderson,2024-12-02,20:30,Main Course,Grilled Salmon,2,22.99,45.98,5.52,51.5,Mobile Pay,George P.,4,Completed
+1260,James Martinez,2024-05-12,13:15,Beverages,Sparkling Water,1,2.99,2.99,0.36,3.35,Gift Card,Chris T.,12,Refunded
+1261,James Clark,2024-02-23,14:45,Appetizers,Spring Rolls,3,8.99,26.97,3.24,30.21,Debit Card,Evan S.,11,Completed
+1262,Daniel Zhang,2024-04-15,18:45,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Mobile Pay,Bella M.,10,Completed
+1263,Maria Zhang,2024-12-29,11:00,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Debit Card,Diana K.,17,Refunded
+1264,Sophia Robinson,2024-03-22,15:45,Beverages,Iced Tea,2,3.99,7.98,0.96,8.94,Debit Card,George P.,13,Completed
+1265,James Nguyen,2024-11-10,13:45,Beverages,House Wine,1,8.99,8.99,1.08,10.07,Debit Card,Evan S.,25,Completed
+1266,Yuki Zhang,2025-02-11,11:00,Main Course,Shrimp Scampi,1,21.99,21.99,2.64,24.63,Mobile Pay,Evan S.,22,Completed
+1267,Tom Clark,2024-09-27,20:30,Beverages,Craft Beer,1,6.99,6.99,0.84,7.83,Credit Card,Fiona L.,15,Completed
+1268,Chloe Davis,2025-02-20,20:30,Appetizers,Bruschetta,1,8.49,8.49,1.02,9.51,Credit Card,Evan S.,4,Completed
+1269,Sophia Moore,2024-12-21,12:45,Beverages,Craft Beer,1,6.99,6.99,0.84,7.83,Mobile Pay,Chris T.,16,Completed
+1270,Ahmed Robinson,2024-12-21,20:15,Main Course,Vegetable Stir Fry,1,15.99,15.99,1.92,17.91,Debit Card,Hannah W.,20,Completed
+1271,Maria Gonzalez,2024-07-02,10:45,Main Course,Mushroom Risotto,3,17.99,53.97,6.48,60.45,Gift Card,Hannah W.,14,Cancelled
+1272,Fatima Clark,2024-07-31,21:45,Beverages,Iced Tea,1,3.99,3.99,0.48,4.47,Credit Card,Evan S.,2,Completed
+1273,Robert Anderson,2024-10-02,14:15,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Mobile Pay,Bella M.,19,Cancelled
+1274,Emily Taylor,2025-01-31,18:30,Appetizers,Chicken Wings,2,13.99,27.98,3.36,31.34,Gift Card,George P.,4,Completed
+1275,Chen Lopez,2024-11-30,22:15,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Cash,Hannah W.,4,Completed
+1276,Priya Zhang,2024-05-01,13:30,Beverages,Iced Tea,2,3.99,7.98,0.96,8.94,Debit Card,Alex R.,19,Completed
+1277,Ava Robinson,2024-05-23,19:15,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Cash,Bella M.,5,Cancelled
+1278,Priya Zhang,2024-07-29,10:30,Main Course,Chicken Alfredo,1,18.99,18.99,2.28,21.27,Cash,George P.,16,Completed
+1279,David Walker,2024-11-19,14:45,Beverages,House Wine,1,8.99,8.99,1.08,10.07,Credit Card,Evan S.,23,Completed
+1280,Lena Young,2024-07-07,17:45,Desserts,Crème Brûlée,1,9.49,9.49,1.14,10.63,Credit Card,Hannah W.,21,Refunded
+1281,Fatima Patel,2024-07-02,11:45,Main Course,Lamb Chops,3,29.99,89.97,10.8,100.77,Mobile Pay,Fiona L.,10,Completed
+1282,Juan Robinson,2024-10-22,12:45,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Mobile Pay,Bella M.,6,Completed
+1283,Daniel Harris,2024-01-01,16:15,Main Course,BBQ Ribs,1,26.99,26.99,3.24,30.23,Cash,Fiona L.,9,Completed
+1284,Carlos Moore,2024-12-06,20:15,Appetizers,Soup of the Day,2,7.99,15.98,1.92,17.9,Debit Card,Bella M.,23,Completed
+1285,Emily Smith,2024-04-19,17:00,Main Course,Mushroom Risotto,2,17.99,35.98,4.32,40.3,Mobile Pay,Alex R.,23,Completed
+1286,Juan Lopez,2024-03-02,16:15,Beverages,Fresh Lemonade,1,4.99,4.99,0.6,5.59,Credit Card,Bella M.,4,Refunded
+1287,Juan Moore,2025-03-27,14:15,Beverages,Fresh Juice,3,5.49,16.47,1.98,18.45,Debit Card,Chris T.,3,Refunded
+1288,Luis Walker,2024-01-05,19:15,Beverages,Sparkling Water,2,2.99,5.98,0.72,6.7,Debit Card,Hannah W.,7,Completed
+1289,Carlos Young,2024-02-21,12:00,Beverages,Sparkling Water,4,2.99,11.96,1.44,13.4,Cash,Diana K.,9,Completed
+1290,Ahmed Garcia,2024-05-07,18:30,Appetizers,Chicken Wings,3,13.99,41.97,5.04,47.01,Cash,Diana K.,24,Completed
+1291,William Thomas,2024-11-26,10:15,Beverages,House Wine,1,8.99,8.99,1.08,10.07,Mobile Pay,Bella M.,17,Refunded
+1292,Anna Smith,2024-07-03,15:15,Beverages,Fresh Juice,3,5.49,16.47,1.98,18.45,Mobile Pay,Chris T.,25,Completed
+1293,Emma Lee,2024-02-07,10:00,Appetizers,Caesar Salad,1,10.99,10.99,1.32,12.31,Credit Card,Evan S.,21,Completed
+1294,Yuki Lewis,2025-01-27,16:45,Beverages,Fresh Lemonade,2,4.99,9.98,1.2,11.18,Gift Card,Chris T.,9,Cancelled
+1295,Carlos Thomas,2024-02-10,18:15,Main Course,Fish & Chips,1,16.99,16.99,2.04,19.03,Gift Card,Bella M.,10,Refunded
+1296,Yuki White,2025-01-08,13:00,Main Course,Ribeye Steak,3,34.99,104.97,12.6,117.57,Credit Card,Alex R.,10,Completed
+1297,Fatima Nguyen,2024-12-02,21:15,Appetizers,Spring Rolls,2,8.99,17.98,2.16,20.14,Credit Card,Hannah W.,12,Completed
+1298,Luis Lewis,2025-02-04,21:30,Main Course,Shrimp Scampi,1,21.99,21.99,2.64,24.63,Cash,Bella M.,25,Refunded
+1299,Anna Smith,2024-06-20,22:45,Desserts,Crème Brûlée,1,9.49,9.49,1.14,10.63,Gift Card,Bella M.,16,Refunded
+1300,Daniel Lewis,2024-07-03,10:45,Main Course,Shrimp Scampi,1,21.99,21.99,2.64,24.63,Credit Card,Bella M.,8,Cancelled
+1301,Chen Lewis,2024-01-02,10:00,Main Course,Grilled Salmon,1,22.99,22.99,2.76,25.75,Mobile Pay,Chris T.,2,Completed
+1302,Grace Zhang,2024-12-31,21:45,Main Course,Shrimp Scampi,1,21.99,21.99,2.64,24.63,Cash,Bella M.,19,Completed
+1303,Ava Martinez,2024-09-14,20:00,Main Course,Mushroom Risotto,3,17.99,53.97,6.48,60.45,Credit Card,Bella M.,15,Completed
+1304,Tom Thomas,2025-01-31,14:30,Appetizers,Calamari,1,12.99,12.99,1.56,14.55,Cash,Evan S.,19,Completed
+1305,Raj Thomas,2025-01-13,19:15,Beverages,Sparkling Water,2,2.99,5.98,0.72,6.7,Mobile Pay,Diana K.,5,Completed
+1306,James King,2024-07-28,10:15,Desserts,Chocolate Lava Cake,4,8.99,35.96,4.32,40.28,Credit Card,George P.,24,Refunded
+1307,Chen Thomas,2024-02-23,13:15,Beverages,House Wine,4,8.99,35.96,4.32,40.28,Debit Card,Evan S.,3,Refunded
+1308,Maria King,2024-04-28,18:45,Desserts,Ice Cream Sundae,4,6.99,27.96,3.36,31.32,Credit Card,Bella M.,17,Cancelled
+1309,David Chen,2025-02-23,16:00,Appetizers,Soup of the Day,2,7.99,15.98,1.92,17.9,Debit Card,Evan S.,9,Completed
+1310,Tom Hernandez,2025-02-14,16:30,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Credit Card,Chris T.,25,Completed
+1311,Priya Walker,2024-02-25,12:00,Main Course,Vegetable Stir Fry,1,15.99,15.99,1.92,17.91,Mobile Pay,Fiona L.,25,Completed
+1312,Michael Harris,2024-06-06,17:30,Appetizers,Spring Rolls,1,8.99,8.99,1.08,10.07,Cash,Alex R.,7,Refunded
+1313,Sarah Gonzalez,2024-06-16,12:00,Main Course,Shrimp Scampi,1,21.99,21.99,2.64,24.63,Credit Card,Evan S.,9,Refunded
+1314,Sarah Davis,2024-01-16,16:45,Main Course,Ribeye Steak,1,34.99,34.99,4.2,39.19,Debit Card,Alex R.,2,Completed
+1315,Sarah Lee,2024-04-23,12:15,Beverages,Sparkling Water,2,2.99,5.98,0.72,6.7,Credit Card,Evan S.,3,Cancelled
+1316,James Garcia,2024-04-11,20:45,Main Course,Ribeye Steak,3,34.99,104.97,12.6,117.57,Cash,Alex R.,15,Completed
+1317,Maria Davis,2024-10-20,16:45,Beverages,Fresh Lemonade,1,4.99,4.99,0.6,5.59,Mobile Pay,Fiona L.,7,Completed
+1318,Lena Davis,2024-05-20,14:45,Main Course,Grilled Salmon,2,22.99,45.98,5.52,51.5,Gift Card,Evan S.,16,Completed
+1319,Mia Young,2024-10-08,17:00,Appetizers,Caesar Salad,1,10.99,10.99,1.32,12.31,Mobile Pay,Diana K.,21,Completed
+1320,Raj Robinson,2025-02-10,10:45,Desserts,Ice Cream Sundae,2,6.99,13.98,1.68,15.66,Mobile Pay,Fiona L.,13,Completed
+1321,Robert Davis,2024-01-14,15:15,Appetizers,Chicken Wings,2,13.99,27.98,3.36,31.34,Credit Card,Fiona L.,25,Completed
+1322,Kevin Anderson,2024-03-22,11:15,Main Course,BBQ Ribs,2,26.99,53.98,6.48,60.46,Credit Card,George P.,12,Completed
+1323,Lena Lopez,2025-03-08,12:15,Main Course,Shrimp Scampi,3,21.99,65.97,7.92,73.89,Cash,Alex R.,23,Cancelled
+1324,Yuki Moore,2024-10-17,19:15,Main Course,Vegetable Stir Fry,2,15.99,31.98,3.84,35.82,Debit Card,Alex R.,3,Completed
+1325,Maria Anderson,2024-11-04,13:00,Beverages,Fresh Lemonade,1,4.99,4.99,0.6,5.59,Gift Card,Chris T.,11,Completed
+1326,Yuki Davis,2025-02-14,15:00,Appetizers,Garlic Bread,2,5.99,11.98,1.44,13.42,Debit Card,Fiona L.,3,Completed
+1327,Ava Patel,2024-12-05,16:00,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Debit Card,George P.,21,Refunded
+1328,Emma Chen,2024-06-11,12:30,Main Course,Chicken Alfredo,1,18.99,18.99,2.28,21.27,Cash,Chris T.,24,Completed
+1329,James Patel,2024-10-20,16:00,Main Course,Shrimp Scampi,3,21.99,65.97,7.92,73.89,Gift Card,Bella M.,16,Completed
+1330,David Hernandez,2025-01-16,11:15,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Credit Card,Fiona L.,15,Refunded
+1331,James Taylor,2024-04-17,13:00,Desserts,Tiramisu,2,8.49,16.98,2.04,19.02,Credit Card,George P.,15,Completed
+1332,Chen White,2024-03-26,16:45,Beverages,Sparkling Water,2,2.99,5.98,0.72,6.7,Credit Card,Diana K.,6,Completed
+1333,Daniel Garcia,2025-02-13,10:30,Appetizers,Caesar Salad,1,10.99,10.99,1.32,12.31,Credit Card,Fiona L.,6,Completed
+1334,Anna Jackson,2024-03-23,21:00,Appetizers,Caesar Salad,2,10.99,21.98,2.64,24.62,Gift Card,Alex R.,14,Completed
+1335,Ahmed Davis,2024-11-06,16:15,Appetizers,Spring Rolls,1,8.99,8.99,1.08,10.07,Debit Card,Evan S.,22,Completed
+1336,Olivia Thomas,2024-05-01,11:00,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Mobile Pay,Alex R.,12,Completed
+1337,James White,2024-02-14,14:45,Main Course,Ribeye Steak,1,34.99,34.99,4.2,39.19,Debit Card,Evan S.,3,Refunded
+1338,Emma Gonzalez,2024-02-29,14:45,Beverages,House Wine,3,8.99,26.97,3.24,30.21,Cash,George P.,6,Completed
+1339,Ava Young,2024-07-14,15:15,Beverages,Fresh Lemonade,1,4.99,4.99,0.6,5.59,Mobile Pay,Diana K.,9,Completed
+1340,Kevin Johnson,2024-03-18,22:00,Appetizers,Bruschetta,1,8.49,8.49,1.02,9.51,Gift Card,Diana K.,18,Completed
+1341,Maria Lopez,2024-07-17,18:45,Beverages,Craft Beer,3,6.99,20.97,2.52,23.49,Mobile Pay,Bella M.,13,Completed
+1342,Anna Gonzalez,2024-12-31,10:15,Appetizers,Chicken Wings,1,13.99,13.99,1.68,15.67,Debit Card,Diana K.,5,Completed
+1343,Maria White,2024-02-10,20:45,Main Course,Chicken Alfredo,3,18.99,56.97,6.84,63.81,Cash,Bella M.,3,Completed
+1344,William Robinson,2024-07-22,18:30,Desserts,Crème Brûlée,1,9.49,9.49,1.14,10.63,Credit Card,George P.,4,Refunded
+1345,Mia Brown,2024-03-16,19:00,Appetizers,Calamari,2,12.99,25.98,3.12,29.1,Cash,Fiona L.,14,Cancelled
+1346,Robert Jackson,2024-12-01,17:45,Appetizers,Garlic Bread,1,5.99,5.99,0.72,6.71,Debit Card,George P.,2,Cancelled
+1347,William Young,2025-03-26,15:15,Appetizers,Bruschetta,1,8.49,8.49,1.02,9.51,Cash,Alex R.,11,Completed
+1348,Sarah Zhang,2024-06-04,14:30,Beverages,Fresh Juice,2,5.49,10.98,1.32,12.3,Credit Card,Chris T.,10,Completed
+1349,Chen Harris,2025-01-31,15:30,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Debit Card,Diana K.,14,Completed
+1350,Chen Clark,2025-01-23,18:30,Appetizers,Calamari,2,12.99,25.98,3.12,29.1,Credit Card,George P.,5,Completed
+1351,Priya Gonzalez,2024-09-25,19:00,Main Course,Mushroom Risotto,3,17.99,53.97,6.48,60.45,Debit Card,Diana K.,2,Completed
+1352,Daniel Johnson,2024-07-03,21:15,Desserts,Tiramisu,3,8.49,25.47,3.06,28.53,Gift Card,Bella M.,22,Completed
+1353,James Anderson,2024-07-09,17:45,Main Course,Vegetable Stir Fry,2,15.99,31.98,3.84,35.82,Cash,Chris T.,9,Completed
+1354,Chen Lopez,2024-12-18,11:30,Appetizers,Soup of the Day,1,7.99,7.99,0.96,8.95,Gift Card,Diana K.,21,Completed
+1355,Isabella Kim,2024-04-15,14:45,Appetizers,Chicken Wings,2,13.99,27.98,3.36,31.34,Credit Card,Chris T.,21,Completed
+1356,Sophia Hall,2025-02-14,10:15,Desserts,Crème Brûlée,3,9.49,28.47,3.42,31.89,Cash,Evan S.,14,Refunded
+1357,Anna Jackson,2025-03-12,15:45,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Gift Card,George P.,19,Cancelled
+1358,Emily Smith,2024-09-18,20:30,Desserts,Tiramisu,2,8.49,16.98,2.04,19.02,Mobile Pay,Fiona L.,9,Completed
+1359,Ahmed Hernandez,2025-03-17,14:30,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Debit Card,George P.,22,Completed
+1360,Juan Kim,2024-03-12,21:00,Beverages,Sparkling Water,1,2.99,2.99,0.36,3.35,Mobile Pay,George P.,24,Completed
+1361,Maria Walker,2024-12-28,19:15,Desserts,Cheesecake,2,7.99,15.98,1.92,17.9,Mobile Pay,Fiona L.,17,Refunded
+1362,Olivia Gonzalez,2024-03-28,20:15,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Cash,Chris T.,22,Refunded
+1363,Anna Hernandez,2024-12-01,11:15,Desserts,Cheesecake,2,7.99,15.98,1.92,17.9,Cash,Fiona L.,12,Completed
+1364,Robert Walker,2024-05-30,17:00,Beverages,Fresh Lemonade,3,4.99,14.97,1.8,16.77,Gift Card,Bella M.,16,Cancelled
+1365,Anna Wilson,2024-09-13,11:45,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Debit Card,Diana K.,11,Completed
+1366,Mia Walker,2024-08-22,12:30,Main Course,Ribeye Steak,1,34.99,34.99,4.2,39.19,Debit Card,Alex R.,1,Completed
+1367,Daniel Taylor,2024-04-17,22:15,Main Course,Vegetable Stir Fry,2,15.99,31.98,3.84,35.82,Credit Card,George P.,21,Completed
+1368,Mia Jackson,2024-08-07,17:45,Appetizers,Spring Rolls,2,8.99,17.98,2.16,20.14,Cash,Fiona L.,25,Completed
+1369,Sarah Lewis,2024-04-07,10:00,Main Course,Mushroom Risotto,2,17.99,35.98,4.32,40.3,Cash,Chris T.,4,Completed
+1370,William Lewis,2024-10-28,14:15,Appetizers,Chicken Wings,1,13.99,13.99,1.68,15.67,Cash,Fiona L.,14,Completed
+1371,Anna Kim,2024-03-09,15:45,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Mobile Pay,Diana K.,8,Completed
+1372,Chen Brown,2024-04-18,21:00,Main Course,Ribeye Steak,1,34.99,34.99,4.2,39.19,Credit Card,Evan S.,25,Completed
+1373,Grace Hall,2024-01-25,19:00,Appetizers,Bruschetta,3,8.49,25.47,3.06,28.53,Credit Card,Bella M.,14,Refunded
+1374,Daniel Jackson,2024-03-04,18:30,Beverages,Soft Drink,1,2.99,2.99,0.36,3.35,Credit Card,George P.,22,Completed
+1375,Emily Kim,2024-09-23,14:15,Beverages,Fresh Juice,3,5.49,16.47,1.98,18.45,Gift Card,Bella M.,10,Refunded
+1376,Emily Zhang,2024-02-24,17:15,Main Course,BBQ Ribs,3,26.99,80.97,9.72,90.69,Debit Card,George P.,10,Completed
+1377,Sophia Johnson,2024-10-07,17:15,Beverages,Sparkling Water,1,2.99,2.99,0.36,3.35,Credit Card,Bella M.,4,Refunded
+1378,Sarah Walker,2024-12-08,17:15,Appetizers,Chicken Wings,2,13.99,27.98,3.36,31.34,Credit Card,Diana K.,15,Completed
+1379,Olivia Taylor,2024-08-25,10:00,Main Course,Grilled Salmon,3,22.99,68.97,8.28,77.25,Cash,Fiona L.,14,Refunded
+1380,Chen Martinez,2024-02-18,22:00,Appetizers,Chicken Wings,1,13.99,13.99,1.68,15.67,Debit Card,Fiona L.,15,Completed
+1381,Chloe Taylor,2025-03-25,21:00,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Mobile Pay,Hannah W.,9,Completed
+1382,Sarah Jackson,2024-12-19,17:45,Main Course,Ribeye Steak,1,34.99,34.99,4.2,39.19,Credit Card,Bella M.,14,Completed
+1383,Lena Walker,2024-09-04,22:45,Main Course,Lamb Chops,2,29.99,59.98,7.2,67.18,Gift Card,Chris T.,16,Completed
+1384,Lena Clark,2024-02-27,16:45,Appetizers,Spring Rolls,1,8.99,8.99,1.08,10.07,Cash,Diana K.,22,Completed
+1385,Tom Hernandez,2024-09-22,18:00,Beverages,Soft Drink,2,2.99,5.98,0.72,6.7,Mobile Pay,George P.,5,Completed
+1386,Sarah Lopez,2024-10-12,19:00,Appetizers,Bruschetta,3,8.49,25.47,3.06,28.53,Gift Card,Hannah W.,6,Completed
+1387,Carlos Lee,2024-09-08,15:15,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Debit Card,George P.,13,Cancelled
+1388,Sarah Anderson,2024-02-10,17:45,Beverages,Fresh Lemonade,3,4.99,14.97,1.8,16.77,Mobile Pay,Bella M.,16,Completed
+1389,Chen Chen,2024-01-10,11:45,Beverages,Fresh Lemonade,2,4.99,9.98,1.2,11.18,Credit Card,Evan S.,17,Completed
+1390,Grace Wilson,2024-12-01,20:45,Desserts,Tiramisu,3,8.49,25.47,3.06,28.53,Debit Card,Fiona L.,18,Completed
+1391,Priya Hall,2024-11-03,17:30,Beverages,Fresh Lemonade,1,4.99,4.99,0.6,5.59,Debit Card,Fiona L.,12,Completed
+1392,Sarah Chen,2025-02-13,14:30,Appetizers,Spring Rolls,3,8.99,26.97,3.24,30.21,Mobile Pay,George P.,4,Completed
+1393,Robert Hall,2024-04-10,13:00,Beverages,Iced Tea,1,3.99,3.99,0.48,4.47,Debit Card,Fiona L.,4,Refunded
+1394,Priya White,2024-01-24,20:00,Beverages,House Wine,2,8.99,17.98,2.16,20.14,Gift Card,Hannah W.,1,Completed
+1395,Luis Nguyen,2024-01-25,18:45,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Debit Card,Chris T.,24,Refunded
+1396,Sarah Brown,2024-02-23,16:30,Beverages,House Wine,4,8.99,35.96,4.32,40.28,Debit Card,George P.,11,Completed
+1397,Olivia Harris,2025-02-16,12:15,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Gift Card,Fiona L.,23,Completed
+1398,Chen King,2024-10-10,20:15,Main Course,Mushroom Risotto,2,17.99,35.98,4.32,40.3,Cash,Fiona L.,22,Refunded
+1399,David Patel,2024-11-28,12:30,Appetizers,Chicken Wings,1,13.99,13.99,1.68,15.67,Mobile Pay,George P.,22,Cancelled
+1400,Chen Young,2025-03-06,18:30,Beverages,Fresh Juice,1,5.49,5.49,0.66,6.15,Credit Card,George P.,5,Completed
+1401,Maria Kim,2024-01-29,13:30,Main Course,BBQ Ribs,2,26.99,53.98,6.48,60.46,Debit Card,Evan S.,7,Completed
+1402,Priya Robinson,2024-01-17,15:45,Appetizers,Calamari,3,12.99,38.97,4.68,43.65,Gift Card,George P.,8,Completed
+1403,Luis Zhang,2025-02-11,22:30,Appetizers,Soup of the Day,1,7.99,7.99,0.96,8.95,Cash,Alex R.,1,Cancelled
+1404,Chen Taylor,2024-04-13,19:45,Main Course,Shrimp Scampi,2,21.99,43.98,5.28,49.26,Gift Card,Diana K.,25,Refunded
+1405,Chen Wilson,2024-05-30,17:15,Appetizers,Garlic Bread,4,5.99,23.96,2.88,26.84,Gift Card,George P.,2,Completed
+1406,Mia Taylor,2024-10-11,14:15,Main Course,BBQ Ribs,1,26.99,26.99,3.24,30.23,Mobile Pay,Chris T.,2,Refunded
+1407,David King,2024-06-14,19:00,Desserts,Ice Cream Sundae,2,6.99,13.98,1.68,15.66,Gift Card,Bella M.,23,Completed
+1408,Juan Lewis,2024-04-22,12:00,Main Course,Lamb Chops,2,29.99,59.98,7.2,67.18,Mobile Pay,Fiona L.,8,Completed
+1409,Anna Wilson,2024-12-05,15:30,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Gift Card,Hannah W.,18,Cancelled
+1410,Sarah Lee,2024-11-28,10:00,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Gift Card,Diana K.,2,Cancelled
+1411,Fatima Young,2024-06-13,16:00,Beverages,Sparkling Water,2,2.99,5.98,0.72,6.7,Cash,Fiona L.,17,Completed
+1412,Raj Lewis,2024-08-16,17:00,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Credit Card,Chris T.,25,Completed
+1413,Grace Robinson,2024-01-04,20:00,Main Course,Mushroom Risotto,3,17.99,53.97,6.48,60.45,Mobile Pay,Diana K.,18,Completed
+1414,Sarah Patel,2025-03-25,21:45,Appetizers,Bruschetta,2,8.49,16.98,2.04,19.02,Credit Card,Fiona L.,2,Completed
+1415,Carlos Garcia,2024-01-28,12:30,Appetizers,Calamari,3,12.99,38.97,4.68,43.65,Cash,George P.,15,Completed
+1416,Ahmed Jackson,2024-08-09,15:00,Beverages,Soft Drink,1,2.99,2.99,0.36,3.35,Credit Card,Bella M.,25,Refunded
+1417,Chen Walker,2024-01-24,21:00,Desserts,Crème Brûlée,1,9.49,9.49,1.14,10.63,Cash,Bella M.,10,Cancelled
+1418,Priya King,2024-08-12,16:45,Appetizers,Soup of the Day,1,7.99,7.99,0.96,8.95,Debit Card,George P.,18,Completed
+1419,Olivia Chen,2024-03-14,14:30,Appetizers,Calamari,3,12.99,38.97,4.68,43.65,Debit Card,Alex R.,1,Completed
+1420,Kevin Hall,2024-07-20,18:00,Desserts,Cheesecake,2,7.99,15.98,1.92,17.9,Cash,George P.,21,Completed
+1421,Tom Lewis,2024-03-13,12:15,Main Course,BBQ Ribs,1,26.99,26.99,3.24,30.23,Debit Card,Alex R.,25,Refunded
+1422,Lena Robinson,2024-08-24,20:00,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Debit Card,Hannah W.,11,Refunded
+1423,Ava Brown,2024-12-09,20:15,Appetizers,Caesar Salad,2,10.99,21.98,2.64,24.62,Debit Card,Hannah W.,15,Completed
+1424,Juan Hall,2024-12-03,14:15,Desserts,Tiramisu,4,8.49,33.96,4.08,38.04,Debit Card,Fiona L.,8,Completed
+1425,Raj Anderson,2024-12-30,21:45,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Cash,Hannah W.,15,Completed
+1426,Ava Lee,2024-06-05,17:00,Main Course,Ribeye Steak,3,34.99,104.97,12.6,117.57,Debit Card,Diana K.,9,Cancelled
+1427,Chen Young,2024-11-16,11:00,Appetizers,Chicken Wings,2,13.99,27.98,3.36,31.34,Credit Card,George P.,25,Cancelled
+1428,Kevin Wilson,2024-01-19,18:30,Beverages,Soft Drink,2,2.99,5.98,0.72,6.7,Cash,Diana K.,25,Completed
+1429,Kevin Nguyen,2025-03-14,14:15,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Mobile Pay,Alex R.,22,Completed
+1430,Isabella Gonzalez,2025-02-16,19:15,Main Course,Vegetable Stir Fry,1,15.99,15.99,1.92,17.91,Gift Card,Chris T.,24,Cancelled
+1431,Chen Clark,2024-07-02,10:15,Beverages,Iced Tea,1,3.99,3.99,0.48,4.47,Cash,Alex R.,22,Completed
+1432,Michael Lewis,2025-02-09,15:45,Beverages,House Wine,3,8.99,26.97,3.24,30.21,Credit Card,Fiona L.,4,Refunded
+1433,Yuki Lewis,2024-11-20,14:30,Main Course,Lamb Chops,2,29.99,59.98,7.2,67.18,Cash,Bella M.,17,Cancelled
+1434,Robert Jackson,2024-04-24,18:45,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Mobile Pay,Alex R.,17,Cancelled
+1435,Anna Brown,2024-08-13,12:15,Appetizers,Calamari,2,12.99,25.98,3.12,29.1,Debit Card,Chris T.,6,Completed
+1436,Ava Hall,2025-01-02,11:15,Beverages,Fresh Juice,1,5.49,5.49,0.66,6.15,Credit Card,Hannah W.,16,Completed
+1437,Michael Walker,2024-03-23,20:45,Appetizers,Garlic Bread,1,5.99,5.99,0.72,6.71,Gift Card,Chris T.,5,Cancelled
+1438,Ahmed Lewis,2024-01-21,19:15,Appetizers,Garlic Bread,1,5.99,5.99,0.72,6.71,Debit Card,George P.,20,Cancelled
+1439,Kevin Chen,2024-01-10,21:30,Appetizers,Garlic Bread,1,5.99,5.99,0.72,6.71,Mobile Pay,Chris T.,8,Completed
+1440,Sarah White,2024-11-03,12:15,Desserts,Cheesecake,2,7.99,15.98,1.92,17.9,Cash,Bella M.,8,Completed
+1441,William Jackson,2024-03-08,11:00,Main Course,Fish & Chips,3,16.99,50.97,6.12,57.09,Gift Card,George P.,5,Refunded
+1442,Chloe Martinez,2024-03-31,17:00,Appetizers,Spring Rolls,1,8.99,8.99,1.08,10.07,Debit Card,Alex R.,25,Cancelled
+1443,Fatima Chen,2024-08-08,18:45,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Mobile Pay,Hannah W.,25,Completed
+1444,William Moore,2024-10-28,22:00,Beverages,Iced Tea,1,3.99,3.99,0.48,4.47,Debit Card,Evan S.,20,Completed
+1445,Anna Robinson,2024-07-28,14:15,Appetizers,Bruschetta,2,8.49,16.98,2.04,19.02,Credit Card,Bella M.,17,Cancelled
+1446,James Jackson,2024-12-01,13:30,Beverages,Sparkling Water,1,2.99,2.99,0.36,3.35,Mobile Pay,Evan S.,9,Refunded
+1447,Tom Robinson,2024-08-04,19:30,Desserts,Ice Cream Sundae,2,6.99,13.98,1.68,15.66,Mobile Pay,Hannah W.,6,Cancelled
+1448,Ava Robinson,2024-10-11,17:30,Desserts,Crème Brûlée,1,9.49,9.49,1.14,10.63,Mobile Pay,Chris T.,22,Refunded
+1449,Emily Nguyen,2024-04-27,17:15,Appetizers,Garlic Bread,2,5.99,11.98,1.44,13.42,Cash,Alex R.,6,Cancelled
+1450,William Chen,2024-01-03,22:00,Main Course,Vegetable Stir Fry,3,15.99,47.97,5.76,53.73,Mobile Pay,Bella M.,9,Completed
+1451,Isabella Moore,2024-02-10,19:00,Beverages,House Wine,2,8.99,17.98,2.16,20.14,Gift Card,Alex R.,25,Completed
+1452,Sarah Davis,2024-11-23,17:45,Appetizers,Garlic Bread,3,5.99,17.97,2.16,20.13,Gift Card,Diana K.,2,Completed
+1453,Raj Hall,2024-09-18,18:15,Main Course,Grilled Salmon,1,22.99,22.99,2.76,25.75,Credit Card,Bella M.,9,Completed
+1454,Priya Jackson,2024-06-29,20:45,Beverages,Craft Beer,1,6.99,6.99,0.84,7.83,Credit Card,Bella M.,3,Refunded
+1455,Grace Thomas,2025-01-06,18:30,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Debit Card,George P.,19,Completed
+1456,James Taylor,2024-03-30,16:00,Appetizers,Calamari,1,12.99,12.99,1.56,14.55,Credit Card,Evan S.,18,Cancelled
+1457,Sarah Zhang,2024-10-21,14:45,Beverages,Craft Beer,1,6.99,6.99,0.84,7.83,Debit Card,Hannah W.,22,Completed
+1458,Daniel Young,2024-10-27,10:45,Appetizers,Caesar Salad,1,10.99,10.99,1.32,12.31,Debit Card,Diana K.,11,Refunded
+1459,Mia Moore,2024-09-21,18:00,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Mobile Pay,Fiona L.,3,Refunded
+1460,Grace King,2024-04-01,17:30,Desserts,Cheesecake,3,7.99,23.97,2.88,26.85,Cash,Diana K.,16,Completed
+1461,Chen Wilson,2024-04-30,21:15,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Debit Card,Fiona L.,5,Cancelled
+1462,Priya Martinez,2024-03-02,11:45,Appetizers,Chicken Wings,3,13.99,41.97,5.04,47.01,Credit Card,Fiona L.,20,Completed
+1463,Juan Clark,2025-03-27,19:30,Beverages,Iced Tea,4,3.99,15.96,1.92,17.88,Gift Card,George P.,8,Completed
+1464,Priya Walker,2024-03-06,10:45,Beverages,Craft Beer,1,6.99,6.99,0.84,7.83,Cash,Chris T.,15,Completed
+1465,Emily Patel,2024-09-22,17:30,Appetizers,Spring Rolls,2,8.99,17.98,2.16,20.14,Mobile Pay,Bella M.,11,Cancelled
+1466,Ava Hall,2025-03-17,14:15,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Gift Card,Fiona L.,6,Completed
+1467,Emma White,2024-04-17,16:30,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Debit Card,Chris T.,19,Cancelled
+1468,Fatima Anderson,2025-02-20,11:30,Main Course,Fish & Chips,1,16.99,16.99,2.04,19.03,Mobile Pay,Chris T.,24,Completed
+1469,David Clark,2025-02-16,10:15,Beverages,House Wine,1,8.99,8.99,1.08,10.07,Gift Card,Fiona L.,16,Cancelled
+1470,Olivia Taylor,2024-10-14,19:00,Beverages,Fresh Lemonade,2,4.99,9.98,1.2,11.18,Credit Card,Evan S.,16,Completed
+1471,Sarah Chen,2024-02-19,17:30,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Gift Card,Fiona L.,1,Completed
+1472,Mia Martinez,2024-06-28,20:15,Main Course,BBQ Ribs,1,26.99,26.99,3.24,30.23,Gift Card,Hannah W.,3,Completed
+1473,William Hall,2024-05-26,17:15,Main Course,Shrimp Scampi,1,21.99,21.99,2.64,24.63,Gift Card,George P.,3,Cancelled
+1474,Carlos Davis,2024-06-24,13:30,Desserts,Tiramisu,2,8.49,16.98,2.04,19.02,Gift Card,George P.,9,Refunded
+1475,Anna Harris,2025-02-03,15:45,Beverages,Iced Tea,1,3.99,3.99,0.48,4.47,Credit Card,Diana K.,22,Completed
+1476,Robert Nguyen,2024-12-24,21:00,Main Course,Chicken Alfredo,1,18.99,18.99,2.28,21.27,Credit Card,Hannah W.,18,Completed
+1477,Maria Smith,2025-01-29,16:00,Appetizers,Caesar Salad,2,10.99,21.98,2.64,24.62,Credit Card,George P.,10,Refunded
+1478,Isabella Anderson,2025-01-12,14:45,Main Course,Chicken Alfredo,2,18.99,37.98,4.56,42.54,Debit Card,Alex R.,22,Completed
+1479,Ava Gonzalez,2024-06-15,17:45,Desserts,Crème Brûlée,1,9.49,9.49,1.14,10.63,Gift Card,Hannah W.,21,Completed
+1480,Chen Chen,2025-03-25,19:45,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Debit Card,Hannah W.,10,Completed
+1481,Ava White,2024-05-13,12:30,Appetizers,Spring Rolls,2,8.99,17.98,2.16,20.14,Debit Card,Evan S.,16,Completed
+1482,Grace Smith,2024-12-18,17:45,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Cash,Diana K.,1,Cancelled
+1483,Grace Moore,2024-04-06,16:45,Beverages,Iced Tea,1,3.99,3.99,0.48,4.47,Mobile Pay,Diana K.,9,Completed
+1484,Carlos White,2024-11-16,13:30,Desserts,Crème Brûlée,3,9.49,28.47,3.42,31.89,Mobile Pay,Bella M.,6,Completed
+1485,David Thomas,2024-02-26,20:45,Beverages,Sparkling Water,2,2.99,5.98,0.72,6.7,Mobile Pay,Fiona L.,1,Completed
+1486,David Johnson,2024-09-30,10:15,Appetizers,Caesar Salad,1,10.99,10.99,1.32,12.31,Mobile Pay,Alex R.,8,Refunded
+1487,Carlos Brown,2024-01-08,17:15,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Mobile Pay,Hannah W.,23,Completed
+1488,Raj Johnson,2024-06-18,11:15,Appetizers,Caesar Salad,2,10.99,21.98,2.64,24.62,Credit Card,Hannah W.,6,Cancelled
+1489,Michael Young,2025-03-06,14:45,Appetizers,Spring Rolls,4,8.99,35.96,4.32,40.28,Debit Card,Hannah W.,8,Completed
+1490,Chen Johnson,2024-04-11,17:00,Main Course,Vegetable Stir Fry,1,15.99,15.99,1.92,17.91,Cash,Chris T.,21,Completed
+1491,Chen Johnson,2025-01-16,18:00,Desserts,Ice Cream Sundae,2,6.99,13.98,1.68,15.66,Debit Card,Alex R.,22,Completed
+1492,Michael Martinez,2024-04-30,20:45,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Cash,Bella M.,13,Cancelled
+1493,Raj Anderson,2024-01-05,10:45,Main Course,Shrimp Scampi,2,21.99,43.98,5.28,49.26,Debit Card,Hannah W.,3,Completed
+1494,Fatima Hall,2024-06-22,22:00,Appetizers,Caesar Salad,2,10.99,21.98,2.64,24.62,Gift Card,Chris T.,16,Completed
+1495,Isabella Hernandez,2024-10-12,22:30,Beverages,Soft Drink,1,2.99,2.99,0.36,3.35,Mobile Pay,Chris T.,9,Completed
+1496,Anna Johnson,2024-09-05,21:45,Desserts,Crème Brûlée,2,9.49,18.98,2.28,21.26,Debit Card,Chris T.,18,Cancelled
+1497,Ava Hernandez,2025-01-09,17:30,Main Course,Ribeye Steak,2,34.99,69.98,8.4,78.38,Mobile Pay,Evan S.,18,Completed
+1498,Ava Harris,2024-01-01,22:45,Main Course,Grilled Salmon,2,22.99,45.98,5.52,51.5,Cash,Diana K.,11,Cancelled
+1499,Chen Garcia,2024-12-03,18:45,Main Course,Fish & Chips,2,16.99,33.98,4.08,38.06,Gift Card,Evan S.,11,Completed
+1500,Mia Chen,2024-06-13,11:00,Appetizers,Spring Rolls,3,8.99,26.97,3.24,30.21,Debit Card,Alex R.,7,Completed
+1501,Emily Clark,2024-04-08,11:00,Beverages,Soft Drink,1,2.99,2.99,0.36,3.35,Gift Card,Evan S.,2,Refunded
+1502,Ava Anderson,2024-11-06,21:00,Appetizers,Garlic Bread,2,5.99,11.98,1.44,13.42,Credit Card,Alex R.,12,Completed
+1503,Grace Nguyen,2025-03-31,16:30,Appetizers,Chicken Wings,2,13.99,27.98,3.36,31.34,Gift Card,Bella M.,10,Completed
+1504,Carlos Wilson,2024-09-22,11:00,Main Course,Fish & Chips,1,16.99,16.99,2.04,19.03,Debit Card,Diana K.,19,Cancelled
+1505,Ahmed Davis,2024-10-12,21:45,Appetizers,Chicken Wings,2,13.99,27.98,3.36,31.34,Cash,Hannah W.,23,Refunded
+1506,Fatima White,2025-03-28,11:15,Main Course,Fish & Chips,1,16.99,16.99,2.04,19.03,Cash,Chris T.,18,Refunded
+1507,Chloe Harris,2024-06-29,15:30,Desserts,Ice Cream Sundae,2,6.99,13.98,1.68,15.66,Mobile Pay,Fiona L.,20,Refunded
+1508,Isabella Walker,2024-10-06,13:45,Desserts,Tiramisu,4,8.49,33.96,4.08,38.04,Mobile Pay,Alex R.,24,Completed
+1509,Maria Thomas,2024-11-01,10:15,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Debit Card,Fiona L.,1,Completed
+1510,Priya Lopez,2024-12-19,14:15,Appetizers,Spring Rolls,1,8.99,8.99,1.08,10.07,Debit Card,Evan S.,12,Completed
+1511,Anna Walker,2024-05-07,13:30,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Gift Card,Bella M.,24,Completed
+1512,Juan Zhang,2024-09-04,12:45,Appetizers,Calamari,2,12.99,25.98,3.12,29.1,Credit Card,George P.,3,Refunded
+1513,Priya Johnson,2025-01-29,15:30,Beverages,House Wine,3,8.99,26.97,3.24,30.21,Credit Card,Alex R.,21,Completed
+1514,Priya Chen,2024-07-14,10:30,Appetizers,Caesar Salad,2,10.99,21.98,2.64,24.62,Debit Card,Diana K.,5,Completed
+1515,Maria Kim,2025-01-09,16:45,Appetizers,Garlic Bread,1,5.99,5.99,0.72,6.71,Mobile Pay,Chris T.,11,Completed
+1516,Carlos Clark,2024-10-19,21:00,Beverages,Sparkling Water,1,2.99,2.99,0.36,3.35,Gift Card,Chris T.,25,Completed
+1517,David Clark,2024-10-13,13:45,Beverages,Soft Drink,2,2.99,5.98,0.72,6.7,Gift Card,Diana K.,8,Cancelled
+1518,Carlos Taylor,2025-02-01,16:30,Appetizers,Spring Rolls,2,8.99,17.98,2.16,20.14,Mobile Pay,Fiona L.,7,Completed
+1519,Juan Moore,2024-10-31,20:00,Desserts,Cheesecake,4,7.99,31.96,3.84,35.8,Gift Card,Chris T.,15,Completed
+1520,Maria King,2025-02-22,13:15,Desserts,Cheesecake,2,7.99,15.98,1.92,17.9,Credit Card,Alex R.,8,Completed
+1521,Chloe King,2024-03-16,14:00,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Mobile Pay,Fiona L.,7,Completed
+1522,Chen Robinson,2024-04-18,13:30,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Debit Card,Alex R.,13,Refunded
+1523,Kevin Young,2024-12-05,18:00,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Debit Card,Evan S.,2,Refunded
+1524,Daniel Chen,2024-01-05,11:45,Desserts,Tiramisu,3,8.49,25.47,3.06,28.53,Credit Card,George P.,8,Completed
+1525,William Lewis,2024-12-29,11:30,Beverages,Fresh Juice,2,5.49,10.98,1.32,12.3,Credit Card,Diana K.,17,Completed
+1526,Daniel Robinson,2024-12-30,10:00,Main Course,Fish & Chips,1,16.99,16.99,2.04,19.03,Mobile Pay,Chris T.,1,Completed
+1527,Ava Kim,2024-06-29,15:30,Main Course,Fish & Chips,1,16.99,16.99,2.04,19.03,Credit Card,Evan S.,13,Refunded
+1528,Anna Lopez,2024-01-16,18:30,Main Course,Chicken Alfredo,1,18.99,18.99,2.28,21.27,Mobile Pay,Chris T.,3,Refunded
+1529,Chen Jackson,2024-09-23,20:15,Beverages,Iced Tea,2,3.99,7.98,0.96,8.94,Mobile Pay,Fiona L.,15,Completed
+1530,Grace Brown,2024-04-15,20:15,Main Course,Chicken Alfredo,1,18.99,18.99,2.28,21.27,Gift Card,George P.,25,Completed
+1531,David Chen,2024-10-16,12:30,Appetizers,Calamari,2,12.99,25.98,3.12,29.1,Credit Card,Fiona L.,5,Completed
+1532,Chen Smith,2025-01-26,15:45,Beverages,Sparkling Water,1,2.99,2.99,0.36,3.35,Cash,Diana K.,4,Completed
+1533,David Davis,2024-01-14,22:30,Main Course,Mushroom Risotto,1,17.99,17.99,2.16,20.15,Credit Card,Bella M.,23,Completed
+1534,Priya Clark,2024-03-09,18:45,Desserts,Cheesecake,3,7.99,23.97,2.88,26.85,Mobile Pay,Chris T.,6,Completed
+1535,Michael Anderson,2024-01-17,16:00,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Debit Card,Bella M.,6,Completed
+1536,Lena Harris,2025-03-19,19:45,Desserts,Ice Cream Sundae,3,6.99,20.97,2.52,23.49,Mobile Pay,Alex R.,20,Completed
+1537,Chen Lopez,2024-07-13,21:30,Beverages,Craft Beer,3,6.99,20.97,2.52,23.49,Gift Card,Alex R.,17,Cancelled
+1538,Emily Harris,2024-08-21,10:15,Beverages,Soft Drink,1,2.99,2.99,0.36,3.35,Mobile Pay,Alex R.,7,Cancelled
+1539,Olivia Harris,2024-07-22,14:30,Beverages,Iced Tea,1,3.99,3.99,0.48,4.47,Gift Card,Chris T.,15,Completed
+1540,Sarah Chen,2024-08-19,11:00,Main Course,Fish & Chips,1,16.99,16.99,2.04,19.03,Mobile Pay,Hannah W.,1,Completed
+1541,Sophia Harris,2024-10-29,21:15,Beverages,Fresh Lemonade,1,4.99,4.99,0.6,5.59,Debit Card,Bella M.,3,Refunded
+1542,Emily Patel,2024-08-18,20:30,Appetizers,Calamari,2,12.99,25.98,3.12,29.1,Gift Card,Chris T.,13,Cancelled
+1543,Grace Jackson,2024-01-23,22:15,Desserts,Crème Brûlée,3,9.49,28.47,3.42,31.89,Debit Card,Chris T.,6,Completed
+1544,Priya Patel,2024-01-27,16:30,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Debit Card,Chris T.,7,Completed
+1545,James Hall,2025-01-26,14:00,Beverages,House Wine,3,8.99,26.97,3.24,30.21,Gift Card,Hannah W.,8,Completed
+1546,Michael Walker,2024-12-03,17:45,Beverages,House Wine,1,8.99,8.99,1.08,10.07,Gift Card,Diana K.,18,Completed
+1547,Robert Hall,2024-11-17,18:15,Appetizers,Garlic Bread,1,5.99,5.99,0.72,6.71,Cash,Chris T.,2,Completed
+1548,Fatima Walker,2025-03-05,19:30,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Mobile Pay,Chris T.,22,Completed
+1549,Olivia Hall,2024-12-04,21:15,Beverages,Soft Drink,2,2.99,5.98,0.72,6.7,Credit Card,Evan S.,11,Completed
+1550,Ava Young,2024-07-13,11:45,Appetizers,Caesar Salad,1,10.99,10.99,1.32,12.31,Credit Card,Evan S.,11,Refunded
+1551,Luis White,2024-09-25,13:15,Appetizers,Spring Rolls,2,8.99,17.98,2.16,20.14,Gift Card,Hannah W.,24,Completed
+1552,Yuki Hall,2025-02-07,21:30,Beverages,Craft Beer,3,6.99,20.97,2.52,23.49,Cash,Fiona L.,5,Cancelled
+1553,Chloe Walker,2024-09-11,18:45,Beverages,Fresh Juice,1,5.49,5.49,0.66,6.15,Gift Card,Evan S.,7,Completed
+1554,James Martinez,2024-01-13,17:00,Main Course,Lamb Chops,1,29.99,29.99,3.6,33.59,Cash,Diana K.,1,Completed
+1555,Ahmed Wilson,2024-12-19,14:30,Appetizers,Caesar Salad,1,10.99,10.99,1.32,12.31,Gift Card,Alex R.,4,Completed
+1556,Fatima Hernandez,2024-06-23,16:00,Main Course,Mushroom Risotto,1,17.99,17.99,2.16,20.15,Cash,Hannah W.,16,Refunded
+1557,Raj Johnson,2024-11-26,12:45,Main Course,Vegetable Stir Fry,3,15.99,47.97,5.76,53.73,Gift Card,Hannah W.,14,Completed
+1558,Lena Nguyen,2024-01-29,18:30,Desserts,Crème Brûlée,2,9.49,18.98,2.28,21.26,Debit Card,Fiona L.,12,Cancelled
+1559,Carlos Brown,2024-05-23,10:30,Beverages,Soft Drink,2,2.99,5.98,0.72,6.7,Debit Card,George P.,6,Cancelled
+1560,Chloe Martinez,2025-03-18,22:30,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Credit Card,Diana K.,12,Completed
+1561,Daniel Lopez,2024-06-03,13:30,Main Course,Ribeye Steak,1,34.99,34.99,4.2,39.19,Credit Card,Bella M.,15,Completed
+1562,Luis Smith,2025-02-13,17:15,Main Course,Shrimp Scampi,3,21.99,65.97,7.92,73.89,Gift Card,Fiona L.,5,Completed
+1563,Priya Gonzalez,2024-02-20,18:15,Main Course,Grilled Salmon,1,22.99,22.99,2.76,25.75,Gift Card,Alex R.,10,Completed
+1564,Lena Johnson,2024-12-17,19:00,Desserts,Ice Cream Sundae,3,6.99,20.97,2.52,23.49,Credit Card,Evan S.,1,Cancelled
+1565,Kevin Lee,2024-06-08,20:15,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Cash,Fiona L.,25,Cancelled
+1566,Daniel Kim,2024-03-01,14:15,Main Course,BBQ Ribs,1,26.99,26.99,3.24,30.23,Gift Card,Bella M.,7,Cancelled
+1567,Grace Moore,2024-10-08,15:30,Main Course,BBQ Ribs,2,26.99,53.98,6.48,60.46,Debit Card,Evan S.,20,Completed
+1568,Anna Hernandez,2024-10-03,17:00,Main Course,Grilled Salmon,1,22.99,22.99,2.76,25.75,Credit Card,George P.,2,Completed
+1569,Carlos White,2024-07-19,12:45,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Debit Card,Bella M.,25,Refunded
+1570,Priya Harris,2024-10-17,12:00,Beverages,Fresh Lemonade,1,4.99,4.99,0.6,5.59,Mobile Pay,Diana K.,8,Completed
+1571,David Gonzalez,2024-11-11,14:30,Beverages,Iced Tea,2,3.99,7.98,0.96,8.94,Cash,Hannah W.,16,Completed
+1572,James Garcia,2024-08-31,11:30,Beverages,House Wine,3,8.99,26.97,3.24,30.21,Cash,Chris T.,17,Completed
+1573,Emily Jackson,2025-02-22,21:00,Desserts,Crème Brûlée,2,9.49,18.98,2.28,21.26,Cash,Hannah W.,13,Cancelled
+1574,Kevin White,2024-05-02,19:15,Main Course,Vegetable Stir Fry,1,15.99,15.99,1.92,17.91,Cash,George P.,14,Completed
+1575,Kevin Zhang,2024-06-24,18:15,Main Course,Ribeye Steak,2,34.99,69.98,8.4,78.38,Gift Card,Bella M.,19,Completed
+1576,Chloe Harris,2024-06-15,18:00,Beverages,Iced Tea,1,3.99,3.99,0.48,4.47,Mobile Pay,Bella M.,22,Completed
+1577,Sarah Hall,2025-01-29,16:30,Beverages,Soft Drink,2,2.99,5.98,0.72,6.7,Credit Card,Chris T.,19,Completed
+1578,Anna Lee,2024-11-21,22:00,Main Course,Chicken Alfredo,1,18.99,18.99,2.28,21.27,Cash,Hannah W.,7,Completed
+1579,Michael Kim,2025-03-25,15:30,Desserts,Ice Cream Sundae,2,6.99,13.98,1.68,15.66,Cash,Alex R.,20,Completed
+1580,Luis Jackson,2025-03-09,12:30,Appetizers,Caesar Salad,3,10.99,32.97,3.96,36.93,Credit Card,Fiona L.,4,Completed
+1581,Tom Thomas,2025-03-19,10:15,Beverages,Soft Drink,2,2.99,5.98,0.72,6.7,Cash,George P.,13,Refunded
+1582,William White,2024-10-06,13:15,Beverages,Iced Tea,1,3.99,3.99,0.48,4.47,Mobile Pay,George P.,5,Completed
+1583,Olivia Gonzalez,2024-12-09,12:15,Appetizers,Spring Rolls,2,8.99,17.98,2.16,20.14,Debit Card,Hannah W.,22,Refunded
+1584,Mia Brown,2024-02-13,12:45,Beverages,Fresh Juice,2,5.49,10.98,1.32,12.3,Mobile Pay,Chris T.,15,Cancelled
+1585,Luis White,2024-10-09,17:45,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Gift Card,Hannah W.,24,Completed
+1586,Isabella Patel,2024-09-13,14:45,Desserts,Chocolate Lava Cake,4,8.99,35.96,4.32,40.28,Gift Card,Fiona L.,4,Completed
+1587,Kevin Clark,2024-12-19,11:15,Desserts,Ice Cream Sundae,2,6.99,13.98,1.68,15.66,Gift Card,Bella M.,8,Cancelled
+1588,Emma Chen,2025-01-14,20:00,Desserts,Crème Brûlée,1,9.49,9.49,1.14,10.63,Cash,Alex R.,16,Cancelled
+1589,Daniel Lewis,2024-08-28,19:30,Beverages,Sparkling Water,4,2.99,11.96,1.44,13.4,Cash,Chris T.,2,Completed
+1590,Yuki King,2024-11-01,21:30,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Gift Card,Alex R.,22,Completed
+1591,Olivia Zhang,2025-01-12,19:00,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Gift Card,Evan S.,9,Completed
+1592,David Hall,2024-05-23,14:30,Appetizers,Bruschetta,1,8.49,8.49,1.02,9.51,Debit Card,Chris T.,22,Cancelled
+1593,Daniel Moore,2025-02-17,12:30,Main Course,Vegetable Stir Fry,1,15.99,15.99,1.92,17.91,Gift Card,Fiona L.,3,Completed
+1594,David Hall,2025-02-24,12:45,Beverages,Fresh Juice,1,5.49,5.49,0.66,6.15,Mobile Pay,Chris T.,7,Refunded
+1595,Kevin Nguyen,2025-03-07,15:00,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Mobile Pay,Hannah W.,10,Completed
+1596,Emma Nguyen,2025-01-20,18:15,Beverages,Soft Drink,2,2.99,5.98,0.72,6.7,Mobile Pay,Chris T.,17,Completed
+1597,Tom White,2024-01-07,14:45,Beverages,Soft Drink,1,2.99,2.99,0.36,3.35,Gift Card,Alex R.,4,Refunded
+1598,Lena Robinson,2024-11-22,15:45,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Credit Card,George P.,15,Completed
+1599,Priya Kim,2025-01-18,13:15,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Credit Card,Alex R.,3,Refunded
+1600,James White,2024-02-20,18:00,Beverages,Sparkling Water,1,2.99,2.99,0.36,3.35,Cash,Diana K.,2,Completed
+1601,James Hall,2024-02-17,10:15,Appetizers,Bruschetta,4,8.49,33.96,4.08,38.04,Credit Card,Chris T.,13,Cancelled
+1602,Fatima Lee,2024-11-27,19:15,Appetizers,Bruschetta,1,8.49,8.49,1.02,9.51,Cash,Bella M.,21,Completed
+1603,Daniel King,2024-05-21,22:45,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Credit Card,Alex R.,13,Completed
+1604,William Hernandez,2024-01-31,14:30,Main Course,Vegetable Stir Fry,1,15.99,15.99,1.92,17.91,Debit Card,George P.,6,Cancelled
+1605,Ahmed Clark,2024-02-25,12:45,Main Course,Ribeye Steak,3,34.99,104.97,12.6,117.57,Cash,Alex R.,3,Completed
+1606,Carlos Walker,2025-01-07,14:45,Appetizers,Soup of the Day,1,7.99,7.99,0.96,8.95,Credit Card,George P.,9,Completed
+1607,David Patel,2024-06-17,16:00,Beverages,House Wine,1,8.99,8.99,1.08,10.07,Credit Card,Diana K.,1,Cancelled
+1608,William Patel,2025-02-22,22:45,Appetizers,Calamari,2,12.99,25.98,3.12,29.1,Cash,Evan S.,13,Completed
+1609,Maria Chen,2024-11-27,11:30,Desserts,Chocolate Lava Cake,3,8.99,26.97,3.24,30.21,Cash,Diana K.,6,Refunded
+1610,Grace Johnson,2024-07-15,20:15,Desserts,Ice Cream Sundae,3,6.99,20.97,2.52,23.49,Cash,Bella M.,21,Completed
+1611,Daniel Nguyen,2024-04-07,12:00,Main Course,Grilled Salmon,2,22.99,45.98,5.52,51.5,Gift Card,Hannah W.,13,Completed
+1612,Carlos Zhang,2024-10-03,20:30,Beverages,Craft Beer,4,6.99,27.96,3.36,31.32,Mobile Pay,Alex R.,11,Completed
+1613,Maria Hernandez,2025-02-07,21:00,Beverages,Fresh Lemonade,1,4.99,4.99,0.6,5.59,Gift Card,Chris T.,24,Completed
+1614,Kevin Anderson,2024-02-06,10:15,Beverages,Soft Drink,1,2.99,2.99,0.36,3.35,Gift Card,Diana K.,23,Completed
+1615,Ahmed Brown,2024-01-08,12:00,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Debit Card,Bella M.,4,Cancelled
+1616,Emily Clark,2024-10-31,22:15,Appetizers,Chicken Wings,1,13.99,13.99,1.68,15.67,Cash,George P.,11,Refunded
+1617,Emily Kim,2024-10-21,18:15,Desserts,Cheesecake,2,7.99,15.98,1.92,17.9,Gift Card,Fiona L.,3,Completed
+1618,Emily Taylor,2024-03-13,22:45,Main Course,Shrimp Scampi,2,21.99,43.98,5.28,49.26,Mobile Pay,Alex R.,5,Completed
+1619,Emily Zhang,2025-03-09,20:45,Main Course,Grilled Salmon,3,22.99,68.97,8.28,77.25,Credit Card,Alex R.,6,Completed
+1620,Lena Garcia,2024-12-27,20:30,Beverages,Soft Drink,3,2.99,8.97,1.08,10.05,Mobile Pay,Chris T.,7,Refunded
+1621,David Chen,2024-05-18,18:45,Beverages,Iced Tea,3,3.99,11.97,1.44,13.41,Gift Card,Alex R.,20,Refunded
+1622,Sophia Patel,2024-09-12,19:00,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Gift Card,Diana K.,4,Completed
+1623,Luis Martinez,2024-11-12,15:15,Beverages,Fresh Juice,2,5.49,10.98,1.32,12.3,Debit Card,Alex R.,7,Completed
+1624,Emily Zhang,2024-03-17,20:45,Beverages,Iced Tea,1,3.99,3.99,0.48,4.47,Credit Card,Fiona L.,10,Completed
+1625,Michael White,2024-05-08,15:45,Appetizers,Spring Rolls,2,8.99,17.98,2.16,20.14,Gift Card,Chris T.,1,Completed
+1626,Emma Lewis,2024-02-29,11:15,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Mobile Pay,Fiona L.,8,Completed
+1627,Priya Martinez,2024-06-15,13:00,Main Course,Lamb Chops,3,29.99,89.97,10.8,100.77,Mobile Pay,Bella M.,16,Completed
+1628,Kevin Clark,2024-01-28,16:15,Main Course,Vegetable Stir Fry,1,15.99,15.99,1.92,17.91,Cash,Hannah W.,24,Completed
+1629,Michael Chen,2024-07-02,14:15,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Gift Card,Evan S.,5,Completed
+1630,Emily Gonzalez,2024-08-26,17:45,Main Course,Shrimp Scampi,1,21.99,21.99,2.64,24.63,Cash,Chris T.,21,Cancelled
+1631,Chloe Young,2024-03-28,19:15,Appetizers,Soup of the Day,3,7.99,23.97,2.88,26.85,Mobile Pay,Hannah W.,15,Completed
+1632,Robert Smith,2025-01-08,16:15,Main Course,Shrimp Scampi,1,21.99,21.99,2.64,24.63,Debit Card,Chris T.,19,Cancelled
+1633,Anna Smith,2024-08-01,10:00,Beverages,Soft Drink,2,2.99,5.98,0.72,6.7,Credit Card,George P.,16,Completed
+1634,Raj Zhang,2024-12-22,11:45,Beverages,Iced Tea,1,3.99,3.99,0.48,4.47,Credit Card,George P.,7,Refunded
+1635,David Moore,2024-05-31,13:00,Appetizers,Soup of the Day,2,7.99,15.98,1.92,17.9,Debit Card,Hannah W.,19,Refunded
+1636,Chen Walker,2024-01-13,17:45,Main Course,Lamb Chops,1,29.99,29.99,3.6,33.59,Cash,Hannah W.,23,Refunded
+1637,Ahmed Smith,2025-03-16,20:00,Beverages,Soft Drink,1,2.99,2.99,0.36,3.35,Credit Card,George P.,25,Completed
+1638,Robert Patel,2024-11-09,18:15,Appetizers,Calamari,3,12.99,38.97,4.68,43.65,Credit Card,Fiona L.,2,Cancelled
+1639,Emily Jackson,2024-07-06,17:00,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Gift Card,Bella M.,18,Refunded
+1640,Yuki Lee,2024-04-14,12:30,Main Course,Fish & Chips,1,16.99,16.99,2.04,19.03,Mobile Pay,Diana K.,25,Refunded
+1641,Chen Lee,2024-04-25,15:30,Desserts,Crème Brûlée,2,9.49,18.98,2.28,21.26,Cash,Bella M.,12,Completed
+1642,Ava Harris,2024-09-05,18:00,Beverages,Soft Drink,2,2.99,5.98,0.72,6.7,Gift Card,Hannah W.,20,Completed
+1643,Ava Zhang,2024-12-10,21:00,Main Course,Vegetable Stir Fry,1,15.99,15.99,1.92,17.91,Mobile Pay,Evan S.,3,Completed
+1644,Emily Davis,2024-05-21,11:15,Beverages,Iced Tea,3,3.99,11.97,1.44,13.41,Gift Card,Alex R.,10,Refunded
+1645,Mia Kim,2024-10-04,12:45,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Credit Card,Diana K.,3,Completed
+1646,James Gonzalez,2025-02-14,13:30,Beverages,Craft Beer,1,6.99,6.99,0.84,7.83,Cash,Hannah W.,15,Completed
+1647,Olivia Walker,2024-03-08,22:30,Main Course,BBQ Ribs,1,26.99,26.99,3.24,30.23,Cash,Alex R.,5,Completed
+1648,Ava Thomas,2024-08-21,12:15,Desserts,Cheesecake,4,7.99,31.96,3.84,35.8,Debit Card,Diana K.,4,Completed
+1649,Maria Hernandez,2024-10-21,12:45,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Gift Card,Alex R.,22,Refunded
+1650,Juan Moore,2024-03-16,15:45,Main Course,Fish & Chips,1,16.99,16.99,2.04,19.03,Credit Card,Hannah W.,25,Completed
+1651,David Harris,2024-06-12,12:00,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Cash,Chris T.,19,Cancelled
+1652,Chen King,2024-08-14,15:00,Beverages,Fresh Lemonade,1,4.99,4.99,0.6,5.59,Gift Card,Evan S.,1,Completed
+1653,William Hall,2025-03-06,13:45,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Gift Card,Diana K.,19,Refunded
+1654,Luis Anderson,2025-02-04,22:30,Main Course,Grilled Salmon,1,22.99,22.99,2.76,25.75,Mobile Pay,Bella M.,17,Refunded
+1655,William Wilson,2024-09-08,15:00,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Mobile Pay,George P.,12,Completed
+1656,James Thomas,2024-06-25,15:30,Beverages,Fresh Juice,2,5.49,10.98,1.32,12.3,Debit Card,Hannah W.,24,Refunded
+1657,Mia Zhang,2024-08-14,14:15,Beverages,Soft Drink,3,2.99,8.97,1.08,10.05,Debit Card,Bella M.,5,Cancelled
+1658,Michael Thomas,2024-08-31,18:30,Appetizers,Calamari,2,12.99,25.98,3.12,29.1,Credit Card,George P.,21,Completed
+1659,Lena Taylor,2024-07-31,12:45,Main Course,Mushroom Risotto,1,17.99,17.99,2.16,20.15,Mobile Pay,Hannah W.,2,Completed
+1660,Sarah Lopez,2024-06-03,19:30,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Debit Card,Alex R.,5,Completed
+1661,Robert Thomas,2024-11-23,20:45,Appetizers,Bruschetta,2,8.49,16.98,2.04,19.02,Cash,Chris T.,16,Completed
+1662,Lena Patel,2024-11-26,13:00,Appetizers,Chicken Wings,1,13.99,13.99,1.68,15.67,Credit Card,Fiona L.,19,Cancelled
+1663,Emma Walker,2024-08-11,14:45,Appetizers,Caesar Salad,2,10.99,21.98,2.64,24.62,Gift Card,Evan S.,6,Completed
+1664,Kevin Johnson,2024-03-15,15:45,Main Course,Shrimp Scampi,1,21.99,21.99,2.64,24.63,Cash,George P.,21,Completed
+1665,Lena Moore,2024-01-25,14:30,Appetizers,Calamari,1,12.99,12.99,1.56,14.55,Debit Card,Chris T.,18,Completed
+1666,Juan Gonzalez,2024-06-10,20:30,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Gift Card,Chris T.,1,Completed
+1667,David Lewis,2024-05-24,15:45,Beverages,Sparkling Water,3,2.99,8.97,1.08,10.05,Debit Card,Diana K.,5,Completed
+1668,Luis Anderson,2025-03-01,13:00,Beverages,House Wine,3,8.99,26.97,3.24,30.21,Credit Card,Alex R.,16,Completed
+1669,Ava Thomas,2024-12-19,15:15,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Cash,Evan S.,1,Completed
+1670,Chen Lopez,2024-03-01,13:15,Main Course,Mushroom Risotto,1,17.99,17.99,2.16,20.15,Debit Card,Bella M.,14,Completed
+1671,Yuki Lee,2025-02-05,11:00,Appetizers,Chicken Wings,1,13.99,13.99,1.68,15.67,Mobile Pay,Diana K.,4,Completed
+1672,Maria Zhang,2024-12-03,18:00,Beverages,Fresh Lemonade,3,4.99,14.97,1.8,16.77,Credit Card,Evan S.,22,Completed
+1673,James Lee,2024-02-19,22:00,Main Course,Mushroom Risotto,1,17.99,17.99,2.16,20.15,Cash,Bella M.,5,Completed
+1674,Tom Nguyen,2024-05-22,19:30,Desserts,Cheesecake,3,7.99,23.97,2.88,26.85,Gift Card,Bella M.,4,Completed
+1675,Sarah Walker,2025-01-25,10:15,Main Course,BBQ Ribs,1,26.99,26.99,3.24,30.23,Gift Card,Bella M.,7,Completed
+1676,Lena Lewis,2025-03-11,21:45,Desserts,Crème Brûlée,1,9.49,9.49,1.14,10.63,Credit Card,Fiona L.,13,Completed
+1677,Mia Wilson,2024-09-20,13:45,Appetizers,Chicken Wings,4,13.99,55.96,6.72,62.68,Credit Card,Bella M.,17,Completed
+1678,David Clark,2025-01-25,15:30,Appetizers,Spring Rolls,1,8.99,8.99,1.08,10.07,Credit Card,Evan S.,15,Completed
+1679,Chloe Nguyen,2024-06-08,20:45,Main Course,Fish & Chips,1,16.99,16.99,2.04,19.03,Mobile Pay,Bella M.,16,Completed
+1680,Fatima Moore,2024-04-01,10:45,Appetizers,Soup of the Day,1,7.99,7.99,0.96,8.95,Credit Card,Chris T.,13,Completed
+1681,William Patel,2024-10-29,11:15,Appetizers,Caesar Salad,4,10.99,43.96,5.28,49.24,Cash,George P.,4,Completed
+1682,Isabella Lopez,2024-08-05,21:45,Desserts,Crème Brûlée,2,9.49,18.98,2.28,21.26,Mobile Pay,Hannah W.,22,Completed
+1683,Chloe Jackson,2024-09-05,18:30,Main Course,Vegetable Stir Fry,1,15.99,15.99,1.92,17.91,Cash,Hannah W.,8,Completed
+1684,Ahmed Brown,2024-01-16,11:00,Appetizers,Soup of the Day,2,7.99,15.98,1.92,17.9,Debit Card,Fiona L.,5,Completed
+1685,Olivia Hall,2024-11-15,11:00,Beverages,Fresh Juice,1,5.49,5.49,0.66,6.15,Cash,Hannah W.,16,Refunded
+1686,Luis Taylor,2024-10-04,15:00,Appetizers,Soup of the Day,3,7.99,23.97,2.88,26.85,Credit Card,Hannah W.,11,Completed
+1687,Tom Jackson,2024-08-14,17:00,Appetizers,Garlic Bread,2,5.99,11.98,1.44,13.42,Cash,Chris T.,16,Refunded
+1688,Mia Brown,2024-06-08,21:45,Beverages,Fresh Juice,1,5.49,5.49,0.66,6.15,Mobile Pay,Hannah W.,16,Refunded
+1689,Grace Gonzalez,2024-03-21,18:00,Beverages,Sparkling Water,1,2.99,2.99,0.36,3.35,Mobile Pay,Fiona L.,25,Cancelled
+1690,Olivia Hernandez,2024-02-01,10:00,Main Course,Shrimp Scampi,1,21.99,21.99,2.64,24.63,Gift Card,Fiona L.,13,Completed
+1691,Emily White,2024-06-25,15:45,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Debit Card,Evan S.,19,Completed
+1692,Carlos King,2024-12-18,11:30,Appetizers,Caesar Salad,1,10.99,10.99,1.32,12.31,Gift Card,Alex R.,15,Completed
+1693,Fatima Gonzalez,2024-08-04,19:45,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Gift Card,Fiona L.,13,Completed
+1694,Kevin Jackson,2024-06-14,19:00,Beverages,Fresh Lemonade,2,4.99,9.98,1.2,11.18,Debit Card,Hannah W.,17,Completed
+1695,Raj Lee,2024-12-07,15:15,Desserts,Tiramisu,4,8.49,33.96,4.08,38.04,Debit Card,Bella M.,18,Completed
+1696,Michael Thomas,2024-05-15,10:30,Beverages,Fresh Juice,1,5.49,5.49,0.66,6.15,Credit Card,Bella M.,19,Refunded
+1697,Juan Taylor,2024-02-04,19:45,Beverages,Iced Tea,1,3.99,3.99,0.48,4.47,Credit Card,Evan S.,17,Refunded
+1698,Raj Thomas,2024-08-09,20:30,Main Course,Lamb Chops,1,29.99,29.99,3.6,33.59,Gift Card,Hannah W.,22,Cancelled
+1699,Priya Robinson,2024-04-02,10:15,Beverages,Iced Tea,2,3.99,7.98,0.96,8.94,Mobile Pay,George P.,19,Completed
+1700,Chen Chen,2024-01-31,18:15,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Debit Card,Evan S.,14,Refunded
+1701,Mia Hernandez,2025-03-16,11:15,Beverages,Sparkling Water,3,2.99,8.97,1.08,10.05,Debit Card,Diana K.,13,Completed
+1702,Isabella Martinez,2024-03-17,13:00,Main Course,BBQ Ribs,1,26.99,26.99,3.24,30.23,Gift Card,George P.,21,Completed
+1703,Anna Johnson,2024-04-13,12:30,Main Course,Grilled Salmon,1,22.99,22.99,2.76,25.75,Cash,Chris T.,21,Refunded
+1704,Tom Johnson,2025-01-04,17:00,Appetizers,Chicken Wings,3,13.99,41.97,5.04,47.01,Cash,Evan S.,3,Cancelled
+1705,Anna White,2024-07-05,20:00,Beverages,Fresh Juice,2,5.49,10.98,1.32,12.3,Debit Card,Bella M.,19,Completed
+1706,Chen Lewis,2024-03-02,18:30,Beverages,Fresh Lemonade,1,4.99,4.99,0.6,5.59,Credit Card,Fiona L.,19,Completed
+1707,Chen Jackson,2025-02-16,21:15,Beverages,Iced Tea,1,3.99,3.99,0.48,4.47,Debit Card,Evan S.,15,Completed
+1708,Mia Taylor,2025-03-17,19:00,Beverages,Craft Beer,1,6.99,6.99,0.84,7.83,Credit Card,George P.,16,Completed
+1709,Fatima Anderson,2024-05-22,22:15,Desserts,Ice Cream Sundae,2,6.99,13.98,1.68,15.66,Cash,Alex R.,24,Completed
+1710,Fatima Zhang,2024-01-28,21:15,Desserts,Crème Brûlée,1,9.49,9.49,1.14,10.63,Cash,Bella M.,18,Refunded
+1711,Tom Anderson,2025-03-15,17:45,Appetizers,Soup of the Day,3,7.99,23.97,2.88,26.85,Cash,Bella M.,25,Completed
+1712,Isabella Thomas,2024-04-17,12:45,Desserts,Ice Cream Sundae,2,6.99,13.98,1.68,15.66,Cash,Hannah W.,16,Completed
+1713,Chen White,2025-03-06,15:45,Appetizers,Chicken Wings,1,13.99,13.99,1.68,15.67,Cash,Bella M.,12,Cancelled
+1714,Mia Hall,2025-01-08,18:30,Beverages,Soft Drink,1,2.99,2.99,0.36,3.35,Credit Card,Chris T.,21,Refunded
+1715,Daniel Zhang,2024-11-24,12:00,Beverages,Iced Tea,2,3.99,7.98,0.96,8.94,Cash,Bella M.,4,Cancelled
+1716,Sophia Anderson,2024-09-21,21:15,Beverages,Fresh Juice,3,5.49,16.47,1.98,18.45,Mobile Pay,Chris T.,9,Completed
+1717,Sophia Kim,2024-10-30,15:30,Main Course,Ribeye Steak,1,34.99,34.99,4.2,39.19,Debit Card,George P.,19,Completed
+1718,Isabella Smith,2024-01-12,18:15,Appetizers,Soup of the Day,1,7.99,7.99,0.96,8.95,Debit Card,George P.,20,Completed
+1719,Mia Hall,2024-05-13,12:00,Desserts,Cheesecake,3,7.99,23.97,2.88,26.85,Credit Card,George P.,25,Completed
+1720,Lena King,2024-08-20,20:45,Appetizers,Garlic Bread,2,5.99,11.98,1.44,13.42,Debit Card,Evan S.,24,Completed
+1721,Emma Jackson,2024-03-07,16:15,Main Course,BBQ Ribs,2,26.99,53.98,6.48,60.46,Debit Card,Chris T.,14,Completed
+1722,Raj Brown,2024-01-15,14:30,Main Course,Vegetable Stir Fry,3,15.99,47.97,5.76,53.73,Cash,Hannah W.,3,Cancelled
+1723,James Clark,2024-03-09,15:45,Main Course,Lamb Chops,2,29.99,59.98,7.2,67.18,Gift Card,Bella M.,4,Completed
+1724,Grace Johnson,2024-01-27,15:15,Beverages,Sparkling Water,4,2.99,11.96,1.44,13.4,Gift Card,Alex R.,1,Refunded
+1725,Robert Lewis,2024-11-13,16:30,Beverages,Soft Drink,1,2.99,2.99,0.36,3.35,Gift Card,Chris T.,9,Completed
+1726,Sophia Lewis,2024-09-09,15:45,Main Course,Ribeye Steak,1,34.99,34.99,4.2,39.19,Gift Card,Chris T.,9,Completed
+1727,Emily Hernandez,2024-01-23,12:45,Desserts,Tiramisu,3,8.49,25.47,3.06,28.53,Cash,Evan S.,17,Completed
+1728,Juan White,2024-03-25,15:45,Main Course,Fish & Chips,3,16.99,50.97,6.12,57.09,Mobile Pay,Diana K.,5,Completed
+1729,Maria Anderson,2024-04-03,10:45,Desserts,Cheesecake,2,7.99,15.98,1.92,17.9,Mobile Pay,Hannah W.,2,Completed
+1730,Daniel Moore,2024-12-29,18:45,Beverages,House Wine,1,8.99,8.99,1.08,10.07,Debit Card,Fiona L.,3,Completed
+1731,Michael Gonzalez,2024-05-25,12:15,Desserts,Crème Brûlée,3,9.49,28.47,3.42,31.89,Gift Card,Alex R.,17,Completed
+1732,Priya Walker,2024-04-02,16:00,Main Course,Vegetable Stir Fry,2,15.99,31.98,3.84,35.82,Cash,Evan S.,22,Completed
+1733,Fatima Martinez,2024-07-20,15:00,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Mobile Pay,Hannah W.,15,Refunded
+1734,Ahmed Taylor,2024-10-31,20:00,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Mobile Pay,Chris T.,7,Completed
+1735,Tom Johnson,2025-02-14,20:30,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Gift Card,George P.,3,Cancelled
+1736,William Taylor,2024-04-01,13:45,Appetizers,Spring Rolls,3,8.99,26.97,3.24,30.21,Debit Card,George P.,10,Completed
+1737,Ahmed Lee,2024-11-30,12:00,Desserts,Ice Cream Sundae,3,6.99,20.97,2.52,23.49,Cash,Chris T.,12,Refunded
+1738,Fatima Martinez,2025-03-02,15:15,Beverages,House Wine,3,8.99,26.97,3.24,30.21,Mobile Pay,George P.,3,Completed
+1739,Priya White,2025-02-19,15:15,Beverages,Soft Drink,1,2.99,2.99,0.36,3.35,Credit Card,Fiona L.,15,Cancelled
+1740,Fatima Anderson,2024-11-27,20:15,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Gift Card,Evan S.,15,Completed
+1741,Mia Garcia,2025-02-14,17:30,Main Course,Chicken Alfredo,2,18.99,37.98,4.56,42.54,Cash,George P.,10,Completed
+1742,Kevin Johnson,2024-10-09,11:00,Appetizers,Calamari,1,12.99,12.99,1.56,14.55,Credit Card,Evan S.,12,Completed
+1743,Robert Walker,2024-02-11,22:00,Appetizers,Bruschetta,2,8.49,16.98,2.04,19.02,Debit Card,George P.,2,Completed
+1744,Carlos White,2025-03-24,21:30,Desserts,Crème Brûlée,2,9.49,18.98,2.28,21.26,Mobile Pay,Evan S.,11,Cancelled
+1745,Lena Gonzalez,2025-02-18,12:15,Main Course,Ribeye Steak,2,34.99,69.98,8.4,78.38,Gift Card,Bella M.,14,Completed
+1746,Grace Smith,2024-01-03,16:00,Appetizers,Garlic Bread,2,5.99,11.98,1.44,13.42,Mobile Pay,George P.,22,Refunded
+1747,Chen Hall,2025-01-06,17:30,Desserts,Ice Cream Sundae,3,6.99,20.97,2.52,23.49,Credit Card,Chris T.,1,Completed
+1748,Michael Martinez,2025-02-21,10:15,Appetizers,Garlic Bread,1,5.99,5.99,0.72,6.71,Debit Card,Diana K.,14,Refunded
+1749,Sarah Chen,2025-03-15,22:15,Appetizers,Caesar Salad,2,10.99,21.98,2.64,24.62,Debit Card,George P.,1,Completed
+1750,Emily Davis,2024-03-19,21:45,Beverages,House Wine,1,8.99,8.99,1.08,10.07,Mobile Pay,Diana K.,7,Cancelled
+1751,Olivia Walker,2025-02-28,16:00,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Mobile Pay,Hannah W.,24,Completed
+1752,Kevin Hall,2025-01-09,18:30,Appetizers,Soup of the Day,1,7.99,7.99,0.96,8.95,Gift Card,Hannah W.,8,Cancelled
+1753,Yuki Johnson,2024-09-27,10:45,Desserts,Crème Brûlée,1,9.49,9.49,1.14,10.63,Mobile Pay,Bella M.,16,Completed
+1754,Chloe Chen,2024-06-26,17:45,Appetizers,Garlic Bread,1,5.99,5.99,0.72,6.71,Debit Card,Fiona L.,15,Completed
+1755,Isabella Lewis,2024-04-22,19:30,Beverages,Iced Tea,3,3.99,11.97,1.44,13.41,Mobile Pay,Fiona L.,16,Completed
+1756,Raj Gonzalez,2024-03-23,19:15,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Debit Card,Diana K.,6,Completed
+1757,Chloe Clark,2024-02-21,22:45,Beverages,Sparkling Water,1,2.99,2.99,0.36,3.35,Gift Card,Alex R.,12,Completed
+1758,Anna Taylor,2024-07-01,20:15,Main Course,Fish & Chips,1,16.99,16.99,2.04,19.03,Credit Card,George P.,4,Completed
+1759,Chloe Anderson,2024-03-02,18:15,Beverages,Sparkling Water,4,2.99,11.96,1.44,13.4,Cash,Evan S.,5,Completed
+1760,Tom Patel,2025-03-23,18:00,Appetizers,Soup of the Day,2,7.99,15.98,1.92,17.9,Credit Card,Bella M.,18,Completed
+1761,Maria Lewis,2024-02-23,12:00,Main Course,Shrimp Scampi,1,21.99,21.99,2.64,24.63,Cash,Hannah W.,25,Refunded
+1762,Luis Clark,2025-01-10,11:15,Desserts,Tiramisu,3,8.49,25.47,3.06,28.53,Credit Card,Hannah W.,14,Completed
+1763,Priya Lee,2024-01-04,13:45,Desserts,Tiramisu,2,8.49,16.98,2.04,19.02,Credit Card,Fiona L.,23,Completed
+1764,Priya White,2024-07-03,20:15,Main Course,Fish & Chips,1,16.99,16.99,2.04,19.03,Debit Card,George P.,14,Completed
+1765,Lena White,2024-08-22,18:30,Appetizers,Soup of the Day,1,7.99,7.99,0.96,8.95,Credit Card,Bella M.,3,Refunded
+1766,Juan Hernandez,2024-07-24,22:15,Beverages,Fresh Lemonade,1,4.99,4.99,0.6,5.59,Credit Card,Chris T.,19,Refunded
+1767,Maria Chen,2024-12-31,22:30,Beverages,House Wine,3,8.99,26.97,3.24,30.21,Gift Card,Fiona L.,12,Completed
+1768,James Lopez,2024-05-23,18:15,Beverages,House Wine,2,8.99,17.98,2.16,20.14,Gift Card,Hannah W.,23,Cancelled
+1769,Ava Young,2025-02-19,22:45,Main Course,BBQ Ribs,1,26.99,26.99,3.24,30.23,Gift Card,George P.,24,Completed
+1770,Chen Nguyen,2025-03-26,12:30,Main Course,Ribeye Steak,2,34.99,69.98,8.4,78.38,Cash,Fiona L.,25,Cancelled
+1771,Ahmed Davis,2024-01-12,10:30,Main Course,BBQ Ribs,2,26.99,53.98,6.48,60.46,Gift Card,Alex R.,12,Completed
+1772,Robert Chen,2024-09-16,15:00,Appetizers,Chicken Wings,2,13.99,27.98,3.36,31.34,Credit Card,Evan S.,19,Completed
+1773,Chen Smith,2024-08-20,15:15,Main Course,Shrimp Scampi,1,21.99,21.99,2.64,24.63,Gift Card,Chris T.,23,Refunded
+1774,William Lewis,2025-01-12,13:00,Desserts,Crème Brûlée,2,9.49,18.98,2.28,21.26,Cash,Bella M.,5,Completed
+1775,Yuki White,2025-02-28,16:00,Appetizers,Spring Rolls,1,8.99,8.99,1.08,10.07,Debit Card,Diana K.,15,Completed
+1776,Carlos Moore,2024-12-12,18:45,Beverages,Fresh Juice,1,5.49,5.49,0.66,6.15,Mobile Pay,George P.,15,Refunded
+1777,Yuki King,2024-09-07,21:45,Main Course,Chicken Alfredo,2,18.99,37.98,4.56,42.54,Mobile Pay,Hannah W.,5,Refunded
+1778,Yuki Lewis,2025-03-17,18:00,Main Course,Vegetable Stir Fry,1,15.99,15.99,1.92,17.91,Debit Card,Fiona L.,4,Cancelled
+1779,Chloe Gonzalez,2024-07-28,11:00,Desserts,Crème Brûlée,1,9.49,9.49,1.14,10.63,Gift Card,Bella M.,12,Completed
+1780,Olivia Moore,2024-06-04,14:45,Appetizers,Chicken Wings,1,13.99,13.99,1.68,15.67,Gift Card,Alex R.,10,Completed
+1781,Anna Thomas,2024-04-20,12:45,Appetizers,Spring Rolls,2,8.99,17.98,2.16,20.14,Credit Card,George P.,16,Completed
+1782,Kevin Thomas,2024-10-16,17:30,Beverages,House Wine,3,8.99,26.97,3.24,30.21,Gift Card,Chris T.,17,Completed
+1783,Ahmed Harris,2025-01-24,17:45,Main Course,Shrimp Scampi,1,21.99,21.99,2.64,24.63,Gift Card,George P.,13,Refunded
+1784,Isabella Young,2024-07-21,15:00,Beverages,Soft Drink,1,2.99,2.99,0.36,3.35,Credit Card,Alex R.,19,Completed
+1785,Ahmed Zhang,2025-01-30,21:30,Appetizers,Bruschetta,2,8.49,16.98,2.04,19.02,Debit Card,Alex R.,19,Cancelled
+1786,Luis Wilson,2025-01-19,17:00,Appetizers,Bruschetta,3,8.49,25.47,3.06,28.53,Debit Card,Evan S.,7,Completed
+1787,Isabella Lopez,2024-12-27,19:45,Appetizers,Chicken Wings,2,13.99,27.98,3.36,31.34,Cash,Alex R.,16,Completed
+1788,Tom King,2024-01-12,15:45,Main Course,Lamb Chops,1,29.99,29.99,3.6,33.59,Gift Card,George P.,9,Completed
+1789,Carlos Martinez,2024-02-20,18:15,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Credit Card,Evan S.,14,Completed
+1790,Fatima Davis,2024-01-31,19:30,Main Course,Grilled Salmon,2,22.99,45.98,5.52,51.5,Cash,Bella M.,11,Completed
+1791,David White,2024-06-14,14:45,Appetizers,Spring Rolls,1,8.99,8.99,1.08,10.07,Gift Card,Diana K.,16,Cancelled
+1792,Luis Lee,2024-09-15,16:00,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Gift Card,Bella M.,16,Completed
+1793,James White,2024-11-20,13:00,Desserts,Crème Brûlée,4,9.49,37.96,4.56,42.52,Credit Card,Chris T.,10,Completed
+1794,Kevin White,2024-08-16,11:15,Main Course,Shrimp Scampi,2,21.99,43.98,5.28,49.26,Debit Card,George P.,18,Completed
+1795,Daniel Johnson,2024-01-01,17:30,Main Course,Grilled Salmon,1,22.99,22.99,2.76,25.75,Mobile Pay,Evan S.,22,Completed
+1796,William Moore,2025-03-07,20:15,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Gift Card,Bella M.,10,Cancelled
+1797,Carlos Jackson,2024-12-23,11:15,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Gift Card,Fiona L.,21,Completed
+1798,Robert Lee,2024-12-28,17:30,Main Course,Shrimp Scampi,1,21.99,21.99,2.64,24.63,Mobile Pay,Fiona L.,1,Cancelled
+1799,Lena Patel,2024-03-09,20:00,Beverages,Fresh Lemonade,3,4.99,14.97,1.8,16.77,Debit Card,Hannah W.,25,Completed
+1800,William Robinson,2024-02-11,22:00,Appetizers,Chicken Wings,3,13.99,41.97,5.04,47.01,Mobile Pay,Bella M.,12,Refunded
+1801,Sarah Jackson,2025-02-27,19:30,Beverages,Iced Tea,3,3.99,11.97,1.44,13.41,Credit Card,Hannah W.,12,Completed
+1802,Lena Wilson,2024-08-15,10:15,Appetizers,Chicken Wings,1,13.99,13.99,1.68,15.67,Cash,Bella M.,20,Completed
+1803,Ahmed Thomas,2025-02-17,21:15,Main Course,Vegetable Stir Fry,4,15.99,63.96,7.68,71.64,Credit Card,Hannah W.,23,Completed
+1804,Yuki Hall,2024-04-17,10:15,Beverages,Fresh Lemonade,3,4.99,14.97,1.8,16.77,Gift Card,Hannah W.,6,Cancelled
+1805,Grace Wilson,2024-12-03,21:15,Appetizers,Calamari,1,12.99,12.99,1.56,14.55,Credit Card,Evan S.,19,Completed
+1806,Tom Anderson,2025-03-27,18:30,Main Course,Grilled Salmon,4,22.99,91.96,11.04,103.0,Gift Card,Evan S.,22,Cancelled
+1807,Grace Young,2024-08-20,10:45,Appetizers,Chicken Wings,3,13.99,41.97,5.04,47.01,Mobile Pay,Evan S.,4,Completed
+1808,Fatima Lewis,2024-08-26,17:30,Appetizers,Bruschetta,1,8.49,8.49,1.02,9.51,Cash,Hannah W.,11,Completed
+1809,James Jackson,2024-04-09,15:00,Appetizers,Bruschetta,1,8.49,8.49,1.02,9.51,Mobile Pay,Diana K.,7,Completed
+1810,Sophia Hernandez,2024-06-08,11:00,Appetizers,Soup of the Day,1,7.99,7.99,0.96,8.95,Credit Card,Fiona L.,9,Cancelled
+1811,Isabella Martinez,2024-08-30,13:30,Appetizers,Chicken Wings,1,13.99,13.99,1.68,15.67,Debit Card,Hannah W.,25,Completed
+1812,Emily Chen,2024-08-16,19:00,Appetizers,Spring Rolls,3,8.99,26.97,3.24,30.21,Mobile Pay,Bella M.,5,Completed
+1813,Maria King,2025-02-14,17:00,Desserts,Crème Brûlée,2,9.49,18.98,2.28,21.26,Credit Card,Alex R.,18,Completed
+1814,Maria Thomas,2025-03-11,16:45,Appetizers,Calamari,2,12.99,25.98,3.12,29.1,Debit Card,Alex R.,15,Cancelled
+1815,William Harris,2025-02-11,16:00,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Cash,Diana K.,4,Cancelled
+1816,Emily Smith,2024-10-31,21:00,Main Course,Chicken Alfredo,2,18.99,37.98,4.56,42.54,Cash,George P.,16,Completed
+1817,Chen Hall,2024-08-15,12:15,Main Course,Grilled Salmon,1,22.99,22.99,2.76,25.75,Cash,George P.,17,Cancelled
+1818,Ahmed Lee,2024-07-02,14:15,Main Course,Vegetable Stir Fry,1,15.99,15.99,1.92,17.91,Cash,Fiona L.,1,Completed
+1819,Luis Walker,2024-12-02,20:15,Appetizers,Garlic Bread,2,5.99,11.98,1.44,13.42,Gift Card,George P.,12,Completed
+1820,Michael Wilson,2024-11-23,13:00,Desserts,Cheesecake,2,7.99,15.98,1.92,17.9,Mobile Pay,Fiona L.,19,Cancelled
+1821,Kevin Hernandez,2024-11-11,14:45,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Credit Card,Diana K.,1,Completed
+1822,Ahmed Anderson,2024-12-20,13:45,Main Course,Mushroom Risotto,1,17.99,17.99,2.16,20.15,Cash,George P.,7,Refunded
+1823,William Davis,2025-02-26,10:30,Appetizers,Spring Rolls,1,8.99,8.99,1.08,10.07,Gift Card,Chris T.,10,Completed
+1824,Daniel Wilson,2024-11-19,19:30,Appetizers,Spring Rolls,1,8.99,8.99,1.08,10.07,Cash,Diana K.,9,Completed
+1825,Chen Davis,2024-06-22,18:15,Main Course,Mushroom Risotto,1,17.99,17.99,2.16,20.15,Cash,Alex R.,22,Completed
+1826,David Jackson,2024-12-01,22:00,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Debit Card,Fiona L.,22,Completed
+1827,Sophia Lewis,2025-02-13,19:45,Appetizers,Spring Rolls,1,8.99,8.99,1.08,10.07,Debit Card,Diana K.,18,Completed
+1828,William Patel,2024-07-10,15:45,Main Course,Grilled Salmon,2,22.99,45.98,5.52,51.5,Gift Card,Evan S.,5,Completed
+1829,Juan Anderson,2024-01-28,20:30,Main Course,Fish & Chips,4,16.99,67.96,8.16,76.12,Mobile Pay,Bella M.,16,Completed
+1830,Raj Kim,2024-11-10,11:15,Beverages,Fresh Juice,3,5.49,16.47,1.98,18.45,Gift Card,Hannah W.,17,Completed
+1831,Daniel Davis,2024-06-13,21:30,Beverages,Soft Drink,4,2.99,11.96,1.44,13.4,Mobile Pay,George P.,21,Completed
+1832,Lena Zhang,2024-10-25,20:00,Main Course,Mushroom Risotto,3,17.99,53.97,6.48,60.45,Mobile Pay,George P.,7,Completed
+1833,Olivia White,2025-03-31,16:15,Desserts,Tiramisu,2,8.49,16.98,2.04,19.02,Debit Card,Evan S.,15,Completed
+1834,Luis Moore,2024-04-27,19:00,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Mobile Pay,Hannah W.,14,Completed
+1835,Mia Moore,2025-02-15,17:30,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Mobile Pay,Evan S.,21,Completed
+1836,Carlos Moore,2024-02-12,14:00,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Credit Card,Alex R.,18,Completed
+1837,Michael Hernandez,2024-04-10,20:30,Desserts,Tiramisu,2,8.49,16.98,2.04,19.02,Cash,Chris T.,25,Completed
+1838,Yuki Nguyen,2024-10-05,14:00,Desserts,Tiramisu,3,8.49,25.47,3.06,28.53,Mobile Pay,Alex R.,16,Completed
+1839,Ahmed Lewis,2025-01-24,12:45,Main Course,Mushroom Risotto,2,17.99,35.98,4.32,40.3,Debit Card,Diana K.,17,Completed
+1840,Kevin Zhang,2024-10-09,22:45,Beverages,Sparkling Water,2,2.99,5.98,0.72,6.7,Cash,George P.,25,Completed
+1841,Yuki White,2024-04-17,17:45,Appetizers,Caesar Salad,1,10.99,10.99,1.32,12.31,Debit Card,Alex R.,16,Completed
+1842,Raj Kim,2025-03-03,15:30,Main Course,Lamb Chops,1,29.99,29.99,3.6,33.59,Mobile Pay,Evan S.,11,Refunded
+1843,Kevin Smith,2024-10-17,22:00,Main Course,Chicken Alfredo,4,18.99,75.96,9.12,85.08,Cash,George P.,13,Cancelled
+1844,Michael Jackson,2024-02-02,18:45,Main Course,Vegetable Stir Fry,1,15.99,15.99,1.92,17.91,Gift Card,Evan S.,3,Completed
+1845,Sophia Martinez,2024-12-11,18:15,Appetizers,Chicken Wings,2,13.99,27.98,3.36,31.34,Mobile Pay,Chris T.,7,Completed
+1846,Carlos King,2024-07-16,14:15,Main Course,BBQ Ribs,2,26.99,53.98,6.48,60.46,Credit Card,Alex R.,12,Completed
+1847,Luis Smith,2024-03-28,15:45,Beverages,Iced Tea,4,3.99,15.96,1.92,17.88,Debit Card,George P.,16,Cancelled
+1848,Chen Garcia,2024-07-18,13:15,Main Course,BBQ Ribs,1,26.99,26.99,3.24,30.23,Mobile Pay,Evan S.,19,Completed
+1849,Michael Lewis,2025-01-01,20:45,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Debit Card,Bella M.,13,Completed
+1850,Chloe Zhang,2024-05-06,18:30,Beverages,House Wine,1,8.99,8.99,1.08,10.07,Credit Card,Bella M.,10,Refunded
+1851,Ahmed Young,2024-08-21,15:30,Beverages,Craft Beer,3,6.99,20.97,2.52,23.49,Debit Card,Diana K.,6,Completed
+1852,Anna Hall,2025-01-10,16:45,Beverages,Soft Drink,1,2.99,2.99,0.36,3.35,Gift Card,George P.,23,Completed
+1853,Maria Anderson,2025-03-29,12:30,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Debit Card,George P.,25,Completed
+1854,Grace Martinez,2024-07-07,11:00,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Cash,Alex R.,15,Completed
+1855,James Garcia,2024-11-23,21:45,Beverages,Sparkling Water,2,2.99,5.98,0.72,6.7,Debit Card,Alex R.,1,Completed
+1856,Robert Martinez,2024-12-29,12:30,Beverages,House Wine,1,8.99,8.99,1.08,10.07,Credit Card,Diana K.,23,Cancelled
+1857,Daniel Brown,2024-08-29,14:15,Main Course,Grilled Salmon,2,22.99,45.98,5.52,51.5,Debit Card,Bella M.,18,Completed
+1858,Chen Jackson,2024-03-27,11:00,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Debit Card,Alex R.,22,Completed
+1859,Grace Wilson,2024-08-14,21:00,Appetizers,Soup of the Day,2,7.99,15.98,1.92,17.9,Mobile Pay,Alex R.,2,Completed
+1860,Priya Jackson,2025-01-27,13:15,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Credit Card,Alex R.,1,Completed
+1861,Juan Lopez,2024-04-08,20:00,Main Course,Ribeye Steak,2,34.99,69.98,8.4,78.38,Debit Card,Chris T.,2,Refunded
+1862,Mia Lewis,2024-02-25,15:30,Main Course,Mushroom Risotto,3,17.99,53.97,6.48,60.45,Mobile Pay,Bella M.,8,Completed
+1863,Michael Martinez,2024-07-01,15:15,Appetizers,Soup of the Day,2,7.99,15.98,1.92,17.9,Credit Card,Diana K.,15,Completed
+1864,Isabella Garcia,2024-12-02,14:30,Appetizers,Spring Rolls,3,8.99,26.97,3.24,30.21,Mobile Pay,Hannah W.,4,Completed
+1865,Yuki Robinson,2025-02-09,19:15,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Mobile Pay,Chris T.,11,Refunded
+1866,Sophia Chen,2025-01-24,21:30,Beverages,Fresh Lemonade,1,4.99,4.99,0.6,5.59,Gift Card,Hannah W.,13,Cancelled
+1867,Luis Chen,2025-01-14,13:00,Main Course,Grilled Salmon,2,22.99,45.98,5.52,51.5,Credit Card,Diana K.,24,Completed
+1868,Mia Lee,2024-05-04,19:00,Appetizers,Garlic Bread,1,5.99,5.99,0.72,6.71,Cash,Chris T.,13,Completed
+1869,Michael Chen,2024-01-20,13:45,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Credit Card,George P.,21,Cancelled
+1870,Sarah Thomas,2025-01-19,10:15,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Gift Card,Diana K.,22,Completed
+1871,Yuki Nguyen,2024-04-23,19:45,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Credit Card,Hannah W.,3,Completed
+1872,Michael Johnson,2024-11-20,12:15,Main Course,Ribeye Steak,1,34.99,34.99,4.2,39.19,Gift Card,Diana K.,17,Completed
+1873,Carlos White,2025-01-06,17:30,Main Course,Mushroom Risotto,1,17.99,17.99,2.16,20.15,Debit Card,Diana K.,10,Cancelled
+1874,Olivia Walker,2024-08-17,20:15,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Cash,George P.,6,Completed
+1875,Emma Harris,2024-08-04,18:45,Main Course,Vegetable Stir Fry,1,15.99,15.99,1.92,17.91,Mobile Pay,Bella M.,25,Completed
+1876,Lena King,2024-06-02,19:15,Main Course,BBQ Ribs,1,26.99,26.99,3.24,30.23,Cash,Evan S.,13,Completed
+1877,Grace Hall,2024-09-03,11:30,Main Course,Vegetable Stir Fry,1,15.99,15.99,1.92,17.91,Debit Card,Alex R.,17,Completed
+1878,Chen Nguyen,2024-07-10,17:45,Beverages,House Wine,4,8.99,35.96,4.32,40.28,Cash,Hannah W.,10,Completed
+1879,Ahmed Walker,2024-02-06,16:00,Appetizers,Soup of the Day,3,7.99,23.97,2.88,26.85,Debit Card,George P.,9,Completed
+1880,Priya King,2025-01-19,21:30,Beverages,Soft Drink,2,2.99,5.98,0.72,6.7,Credit Card,George P.,14,Refunded
+1881,Chen Anderson,2024-05-04,17:00,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Debit Card,Hannah W.,22,Completed
+1882,David Taylor,2024-05-06,19:15,Appetizers,Spring Rolls,2,8.99,17.98,2.16,20.14,Mobile Pay,Bella M.,17,Completed
+1883,Lena Wilson,2025-03-24,16:15,Beverages,Sparkling Water,2,2.99,5.98,0.72,6.7,Gift Card,George P.,19,Cancelled
+1884,Olivia Nguyen,2024-07-29,22:00,Appetizers,Bruschetta,2,8.49,16.98,2.04,19.02,Cash,Evan S.,24,Completed
+1885,Michael King,2025-01-18,16:30,Appetizers,Garlic Bread,3,5.99,17.97,2.16,20.13,Credit Card,Bella M.,25,Completed
+1886,Yuki White,2024-09-25,16:30,Beverages,Iced Tea,1,3.99,3.99,0.48,4.47,Debit Card,Chris T.,7,Refunded
+1887,Emma Davis,2024-09-14,11:45,Main Course,Chicken Alfredo,1,18.99,18.99,2.28,21.27,Debit Card,Evan S.,14,Completed
+1888,Daniel Chen,2024-11-15,11:15,Appetizers,Caesar Salad,1,10.99,10.99,1.32,12.31,Credit Card,Bella M.,11,Completed
+1889,James Walker,2024-04-30,17:45,Appetizers,Spring Rolls,1,8.99,8.99,1.08,10.07,Credit Card,Alex R.,4,Refunded
+1890,Michael Lewis,2025-02-09,10:45,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Cash,George P.,11,Cancelled
+1891,Ava Kim,2025-03-31,15:30,Main Course,Shrimp Scampi,2,21.99,43.98,5.28,49.26,Mobile Pay,Alex R.,12,Cancelled
+1892,Tom Hernandez,2025-02-16,11:00,Beverages,Fresh Juice,2,5.49,10.98,1.32,12.3,Debit Card,Bella M.,17,Completed
+1893,Robert Patel,2025-01-19,13:30,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Mobile Pay,George P.,22,Cancelled
+1894,Michael Smith,2024-11-22,15:00,Desserts,Chocolate Lava Cake,4,8.99,35.96,4.32,40.28,Cash,Hannah W.,8,Refunded
+1895,Chloe Clark,2024-07-23,21:00,Desserts,Ice Cream Sundae,3,6.99,20.97,2.52,23.49,Mobile Pay,Bella M.,24,Refunded
+1896,William Thomas,2024-11-06,13:15,Appetizers,Garlic Bread,1,5.99,5.99,0.72,6.71,Credit Card,Hannah W.,6,Completed
+1897,Anna Harris,2024-02-29,17:15,Main Course,Mushroom Risotto,1,17.99,17.99,2.16,20.15,Credit Card,George P.,23,Completed
+1898,James Davis,2024-06-16,16:30,Main Course,BBQ Ribs,2,26.99,53.98,6.48,60.46,Credit Card,Chris T.,18,Refunded
+1899,Ahmed Nguyen,2024-09-08,11:30,Main Course,Ribeye Steak,2,34.99,69.98,8.4,78.38,Mobile Pay,George P.,21,Refunded
+1900,Ahmed Zhang,2024-10-14,16:15,Main Course,BBQ Ribs,1,26.99,26.99,3.24,30.23,Credit Card,Bella M.,11,Completed
+1901,Chen Walker,2024-04-06,21:00,Desserts,Cheesecake,3,7.99,23.97,2.88,26.85,Mobile Pay,Alex R.,10,Cancelled
+1902,Maria Walker,2024-10-01,13:45,Beverages,Sparkling Water,2,2.99,5.98,0.72,6.7,Debit Card,Diana K.,4,Cancelled
+1903,William Smith,2024-10-02,17:30,Main Course,BBQ Ribs,3,26.99,80.97,9.72,90.69,Mobile Pay,Hannah W.,5,Refunded
+1904,Chloe Thomas,2024-03-15,21:00,Desserts,Tiramisu,2,8.49,16.98,2.04,19.02,Credit Card,Hannah W.,21,Completed
+1905,Sarah Wilson,2024-09-10,14:45,Appetizers,Chicken Wings,1,13.99,13.99,1.68,15.67,Debit Card,Diana K.,23,Refunded
+1906,Chen Johnson,2025-03-19,22:15,Beverages,Soft Drink,1,2.99,2.99,0.36,3.35,Debit Card,George P.,11,Completed
+1907,Mia Kim,2024-08-30,15:45,Beverages,Fresh Lemonade,2,4.99,9.98,1.2,11.18,Cash,Diana K.,23,Completed
+1908,Tom Robinson,2024-07-20,11:15,Desserts,Crème Brûlée,3,9.49,28.47,3.42,31.89,Credit Card,Evan S.,15,Refunded
+1909,Ahmed Davis,2024-10-22,12:45,Beverages,Sparkling Water,3,2.99,8.97,1.08,10.05,Debit Card,Diana K.,24,Completed
+1910,Ahmed Smith,2024-07-04,21:00,Main Course,Lamb Chops,4,29.99,119.96,14.4,134.36,Mobile Pay,Chris T.,2,Refunded
+1911,Emily Moore,2024-08-30,12:00,Appetizers,Calamari,2,12.99,25.98,3.12,29.1,Gift Card,Chris T.,21,Completed
+1912,Chen Jackson,2024-05-05,10:00,Main Course,Lamb Chops,1,29.99,29.99,3.6,33.59,Gift Card,George P.,25,Completed
+1913,Yuki Zhang,2024-12-09,20:00,Beverages,Fresh Juice,3,5.49,16.47,1.98,18.45,Mobile Pay,Hannah W.,12,Completed
+1914,James Martinez,2024-02-29,11:00,Beverages,Soft Drink,2,2.99,5.98,0.72,6.7,Gift Card,Alex R.,19,Completed
+1915,Kevin Walker,2024-09-02,14:00,Main Course,Lamb Chops,1,29.99,29.99,3.6,33.59,Mobile Pay,Chris T.,4,Completed
+1916,Juan Garcia,2024-12-31,22:15,Beverages,Fresh Juice,2,5.49,10.98,1.32,12.3,Mobile Pay,Hannah W.,3,Cancelled
+1917,Luis Lopez,2024-10-26,18:00,Main Course,Ribeye Steak,1,34.99,34.99,4.2,39.19,Gift Card,Chris T.,1,Refunded
+1918,Grace Harris,2025-02-13,15:00,Appetizers,Garlic Bread,2,5.99,11.98,1.44,13.42,Debit Card,Evan S.,25,Completed
+1919,Maria Garcia,2024-03-04,18:30,Desserts,Crème Brûlée,1,9.49,9.49,1.14,10.63,Credit Card,Evan S.,2,Completed
+1920,Luis Young,2025-02-04,14:45,Main Course,Vegetable Stir Fry,2,15.99,31.98,3.84,35.82,Gift Card,Diana K.,23,Completed
+1921,Emily Kim,2025-02-23,10:15,Appetizers,Garlic Bread,1,5.99,5.99,0.72,6.71,Debit Card,Diana K.,19,Completed
+1922,Ava Taylor,2024-03-06,21:45,Appetizers,Calamari,1,12.99,12.99,1.56,14.55,Mobile Pay,Chris T.,13,Refunded
+1923,Daniel Garcia,2024-05-10,20:45,Main Course,Fish & Chips,1,16.99,16.99,2.04,19.03,Cash,Diana K.,23,Refunded
+1924,Ava Walker,2024-12-02,20:15,Beverages,Fresh Juice,1,5.49,5.49,0.66,6.15,Mobile Pay,Alex R.,20,Completed
+1925,Isabella Garcia,2024-05-18,11:00,Beverages,Fresh Lemonade,1,4.99,4.99,0.6,5.59,Credit Card,Fiona L.,25,Completed
+1926,Robert Brown,2025-03-20,22:15,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Debit Card,Bella M.,4,Completed
+1927,Sophia Lewis,2025-01-07,14:45,Appetizers,Calamari,1,12.99,12.99,1.56,14.55,Gift Card,Evan S.,20,Completed
+1928,Emily Young,2024-01-25,12:30,Beverages,Iced Tea,1,3.99,3.99,0.48,4.47,Gift Card,George P.,16,Cancelled
+1929,Kevin Brown,2024-05-12,10:15,Main Course,Chicken Alfredo,1,18.99,18.99,2.28,21.27,Cash,Fiona L.,23,Completed
+1930,Priya Anderson,2024-12-13,19:45,Beverages,Iced Tea,1,3.99,3.99,0.48,4.47,Cash,Evan S.,9,Completed
+1931,Mia Lewis,2025-01-02,13:30,Appetizers,Caesar Salad,1,10.99,10.99,1.32,12.31,Cash,Bella M.,3,Completed
+1932,Chen Anderson,2024-02-17,12:00,Appetizers,Bruschetta,1,8.49,8.49,1.02,9.51,Mobile Pay,George P.,22,Completed
+1933,Luis King,2025-01-09,12:45,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Gift Card,Bella M.,13,Refunded
+1934,James Hall,2024-04-07,21:00,Beverages,Soft Drink,2,2.99,5.98,0.72,6.7,Cash,Alex R.,20,Completed
+1935,Daniel Davis,2024-12-11,22:15,Main Course,Ribeye Steak,1,34.99,34.99,4.2,39.19,Debit Card,Fiona L.,2,Cancelled
+1936,Mia Clark,2024-07-13,12:30,Appetizers,Caesar Salad,3,10.99,32.97,3.96,36.93,Debit Card,Bella M.,10,Cancelled
+1937,Olivia Clark,2024-05-30,14:15,Appetizers,Bruschetta,2,8.49,16.98,2.04,19.02,Mobile Pay,Evan S.,21,Completed
+1938,Luis Lopez,2024-01-19,17:45,Appetizers,Caesar Salad,1,10.99,10.99,1.32,12.31,Mobile Pay,Evan S.,12,Completed
+1939,Emily Smith,2024-06-28,21:15,Beverages,Sparkling Water,1,2.99,2.99,0.36,3.35,Mobile Pay,Diana K.,3,Completed
+1940,Luis Lewis,2024-03-19,16:00,Beverages,Fresh Lemonade,1,4.99,4.99,0.6,5.59,Cash,Hannah W.,13,Completed
+1941,Ava Thomas,2024-07-05,16:15,Desserts,Chocolate Lava Cake,4,8.99,35.96,4.32,40.28,Mobile Pay,Chris T.,12,Completed
+1942,Chen White,2024-01-03,15:15,Appetizers,Garlic Bread,1,5.99,5.99,0.72,6.71,Debit Card,George P.,24,Completed
+1943,Juan Young,2024-01-17,12:15,Beverages,Soft Drink,4,2.99,11.96,1.44,13.4,Credit Card,Hannah W.,18,Completed
+1944,Emma Zhang,2024-12-15,21:15,Desserts,Ice Cream Sundae,2,6.99,13.98,1.68,15.66,Mobile Pay,Bella M.,4,Completed
+1945,Raj Smith,2024-03-05,12:30,Appetizers,Chicken Wings,2,13.99,27.98,3.36,31.34,Credit Card,Fiona L.,14,Refunded
+1946,Chloe Nguyen,2024-01-05,16:45,Desserts,Tiramisu,1,8.49,8.49,1.02,9.51,Mobile Pay,Chris T.,24,Completed
+1947,Luis Davis,2024-05-07,14:00,Desserts,Cheesecake,2,7.99,15.98,1.92,17.9,Mobile Pay,Hannah W.,23,Completed
+1948,Raj Zhang,2024-02-22,21:15,Main Course,Chicken Alfredo,1,18.99,18.99,2.28,21.27,Debit Card,Alex R.,9,Completed
+1949,Michael King,2024-03-15,16:00,Main Course,Ribeye Steak,3,34.99,104.97,12.6,117.57,Mobile Pay,Evan S.,23,Completed
+1950,Ahmed Anderson,2024-04-23,15:45,Beverages,Fresh Lemonade,2,4.99,9.98,1.2,11.18,Credit Card,Bella M.,9,Completed
+1951,Ava Taylor,2024-06-28,21:45,Main Course,Shrimp Scampi,3,21.99,65.97,7.92,73.89,Debit Card,Alex R.,2,Completed
+1952,Fatima Nguyen,2024-06-13,13:30,Beverages,Sparkling Water,3,2.99,8.97,1.08,10.05,Credit Card,Chris T.,9,Completed
+1953,Emma Moore,2024-06-20,14:00,Appetizers,Bruschetta,1,8.49,8.49,1.02,9.51,Gift Card,Fiona L.,12,Completed
+1954,Chen Zhang,2024-07-04,21:30,Main Course,BBQ Ribs,1,26.99,26.99,3.24,30.23,Mobile Pay,Bella M.,5,Completed
+1955,Ahmed Nguyen,2024-11-04,11:00,Main Course,Mushroom Risotto,2,17.99,35.98,4.32,40.3,Credit Card,Fiona L.,10,Completed
+1956,Chen Clark,2025-01-24,13:15,Appetizers,Garlic Bread,1,5.99,5.99,0.72,6.71,Gift Card,Evan S.,25,Refunded
+1957,Tom Gonzalez,2024-10-13,15:30,Beverages,Soft Drink,2,2.99,5.98,0.72,6.7,Mobile Pay,Hannah W.,14,Completed
+1958,Luis King,2024-09-14,22:00,Main Course,BBQ Ribs,2,26.99,53.98,6.48,60.46,Debit Card,Alex R.,19,Completed
+1959,Maria Zhang,2024-12-21,13:45,Beverages,Soft Drink,2,2.99,5.98,0.72,6.7,Gift Card,Chris T.,15,Completed
+1960,Priya Lewis,2024-07-15,18:45,Beverages,Craft Beer,1,6.99,6.99,0.84,7.83,Debit Card,Chris T.,19,Completed
+1961,Michael Walker,2024-12-22,10:45,Desserts,Tiramisu,3,8.49,25.47,3.06,28.53,Cash,Evan S.,18,Refunded
+1962,Emily Davis,2024-04-24,10:15,Desserts,Chocolate Lava Cake,2,8.99,17.98,2.16,20.14,Cash,Evan S.,2,Completed
+1963,Ahmed Anderson,2025-02-25,13:00,Appetizers,Bruschetta,1,8.49,8.49,1.02,9.51,Gift Card,Fiona L.,3,Completed
+1964,Yuki Young,2024-10-08,14:15,Beverages,Craft Beer,1,6.99,6.99,0.84,7.83,Credit Card,Alex R.,12,Refunded
+1965,Isabella Nguyen,2024-05-23,12:30,Appetizers,Calamari,2,12.99,25.98,3.12,29.1,Gift Card,George P.,21,Completed
+1966,Robert Gonzalez,2024-11-16,20:15,Beverages,Iced Tea,1,3.99,3.99,0.48,4.47,Debit Card,George P.,5,Cancelled
+1967,Daniel Anderson,2025-01-08,21:45,Desserts,Cheesecake,3,7.99,23.97,2.88,26.85,Credit Card,Chris T.,15,Completed
+1968,Sophia Lopez,2025-03-17,12:15,Beverages,Soft Drink,1,2.99,2.99,0.36,3.35,Cash,Evan S.,6,Completed
+1969,Anna Davis,2025-02-22,16:15,Appetizers,Garlic Bread,1,5.99,5.99,0.72,6.71,Debit Card,George P.,4,Completed
+1970,Chen Lewis,2024-03-11,21:00,Appetizers,Soup of the Day,1,7.99,7.99,0.96,8.95,Credit Card,Alex R.,5,Completed
+1971,Isabella Lee,2024-02-12,14:15,Appetizers,Chicken Wings,4,13.99,55.96,6.72,62.68,Credit Card,Fiona L.,23,Cancelled
+1972,Carlos Wilson,2024-03-12,17:45,Main Course,BBQ Ribs,1,26.99,26.99,3.24,30.23,Debit Card,Alex R.,18,Completed
+1973,Yuki Taylor,2024-11-17,18:00,Appetizers,Chicken Wings,1,13.99,13.99,1.68,15.67,Gift Card,Bella M.,17,Completed
+1974,Anna Lopez,2024-07-31,12:00,Main Course,Grilled Salmon,1,22.99,22.99,2.76,25.75,Mobile Pay,Fiona L.,21,Completed
+1975,Olivia Anderson,2025-03-26,20:45,Appetizers,Soup of the Day,1,7.99,7.99,0.96,8.95,Credit Card,Bella M.,10,Completed
+1976,Ava Garcia,2024-11-11,15:00,Desserts,Chocolate Lava Cake,3,8.99,26.97,3.24,30.21,Gift Card,Chris T.,14,Completed
+1977,Luis Hernandez,2024-11-03,12:45,Main Course,BBQ Ribs,2,26.99,53.98,6.48,60.46,Cash,Bella M.,9,Completed
+1978,Lena Clark,2024-12-04,15:30,Appetizers,Chicken Wings,1,13.99,13.99,1.68,15.67,Debit Card,Chris T.,11,Refunded
+1979,David Jackson,2024-08-16,21:45,Appetizers,Spring Rolls,2,8.99,17.98,2.16,20.14,Cash,Bella M.,11,Completed
+1980,David Davis,2025-01-27,16:30,Desserts,Ice Cream Sundae,1,6.99,6.99,0.84,7.83,Mobile Pay,Fiona L.,5,Cancelled
+1981,Raj Chen,2024-05-05,16:45,Beverages,Craft Beer,2,6.99,13.98,1.68,15.66,Gift Card,Diana K.,13,Cancelled
+1982,Carlos Walker,2025-01-01,16:15,Appetizers,Garlic Bread,1,5.99,5.99,0.72,6.71,Debit Card,Fiona L.,18,Completed
+1983,Emma Brown,2024-02-26,10:30,Desserts,Cheesecake,1,7.99,7.99,0.96,8.95,Debit Card,George P.,8,Cancelled
+1984,Michael Lopez,2024-04-24,10:15,Appetizers,Bruschetta,2,8.49,16.98,2.04,19.02,Mobile Pay,Alex R.,23,Refunded
+1985,Mia Moore,2024-01-28,21:00,Appetizers,Soup of the Day,3,7.99,23.97,2.88,26.85,Debit Card,Chris T.,12,Completed
+1986,David Garcia,2024-05-05,11:00,Beverages,Iced Tea,2,3.99,7.98,0.96,8.94,Mobile Pay,Chris T.,24,Refunded
+1987,Luis Patel,2024-06-02,17:45,Desserts,Ice Cream Sundae,2,6.99,13.98,1.68,15.66,Credit Card,Bella M.,5,Completed
+1988,Maria Young,2024-11-24,10:15,Main Course,Grilled Salmon,1,22.99,22.99,2.76,25.75,Mobile Pay,Hannah W.,18,Refunded
+1989,Yuki Lopez,2024-05-12,19:30,Main Course,Lamb Chops,3,29.99,89.97,10.8,100.77,Cash,George P.,5,Completed
+1990,Chen Wilson,2024-07-24,19:00,Main Course,Lamb Chops,1,29.99,29.99,3.6,33.59,Gift Card,Bella M.,23,Cancelled
+1991,Daniel Clark,2024-06-09,20:45,Beverages,Iced Tea,1,3.99,3.99,0.48,4.47,Cash,George P.,7,Refunded
+1992,Robert Martinez,2024-02-23,11:30,Desserts,Chocolate Lava Cake,1,8.99,8.99,1.08,10.07,Debit Card,Bella M.,3,Cancelled
+1993,Michael Hall,2024-01-06,22:30,Main Course,Fish & Chips,1,16.99,16.99,2.04,19.03,Credit Card,Evan S.,3,Completed
+1994,Kevin Walker,2024-01-23,19:45,Appetizers,Spring Rolls,1,8.99,8.99,1.08,10.07,Cash,Fiona L.,25,Completed
+1995,Olivia Jackson,2024-09-13,13:30,Beverages,Soft Drink,1,2.99,2.99,0.36,3.35,Debit Card,Bella M.,11,Refunded
+1996,Mia Young,2025-01-14,18:00,Main Course,Grilled Salmon,2,22.99,45.98,5.52,51.5,Mobile Pay,Alex R.,10,Completed
+1997,Sophia Brown,2024-12-15,17:00,Appetizers,Bruschetta,1,8.49,8.49,1.02,9.51,Debit Card,Chris T.,25,Refunded
+1998,Yuki Davis,2024-09-13,18:30,Beverages,Fresh Juice,1,5.49,5.49,0.66,6.15,Cash,George P.,2,Completed
+1999,Anna Patel,2025-01-31,20:45,Main Course,Mushroom Risotto,4,17.99,71.96,8.64,80.6,Gift Card,Chris T.,19,Completed
+2000,Ahmed Clark,2024-02-19,22:00,Main Course,BBQ Ribs,2,26.99,53.98,6.48,60.46,Credit Card,Bella M.,15,Completed
